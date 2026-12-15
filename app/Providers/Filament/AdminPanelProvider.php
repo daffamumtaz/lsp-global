@@ -21,6 +21,7 @@ use Filament\Panel;
 use Filament\PanelProvider;
 use Filament\Support\Assets\Theme;
 use Filament\Support\Colors\Color;
+use Filament\View\PanelsRenderHook;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
 use Illuminate\Cookie\Middleware\EncryptCookies;
 use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
@@ -50,6 +51,7 @@ class AdminPanelProvider extends PanelProvider
             ->brandLogoHeight('44px')
             ->sidebarWidth('272px')
             ->sidebarFullyCollapsibleOnDesktop()
+            ->renderHook(PanelsRenderHook::BODY_END, fn () => view('filament.single-session-modal'))
             ->theme(Theme::make('app')->html(static fn (): string => asset('css/filament/admin/theme.css').'?v='.(is_file(public_path('css/filament/admin/theme.css')) ? filemtime(public_path('css/filament/admin/theme.css')) : '1')))
             ->navigationGroups(['Administrasi', 'Konten Website', 'Data Sertifikasi'])
             ->userMenuItems([Action::make('website')->label('Buka website')->icon('heroicon-o-arrow-top-right-on-square')->url(static fn (): string => route('public.home'))->openUrlInNewTab()])

@@ -35,6 +35,7 @@ class EnforceSingleSession
             }
 
             return redirect()->to(Filament::getPanel('admin')->getLoginUrl())
+                ->with('single_session_kicked', true)
                 ->with('status', 'Sesi Anda berakhir karena akun ini masuk di perangkat lain.');
         }
 
