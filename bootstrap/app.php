@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Middleware\EnforceSingleSession;
 use App\Http\Middleware\RequireAdmin;
 use App\Http\Middleware\SecurityHeaders;
 use Illuminate\Foundation\Application;
@@ -17,6 +18,7 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->trustProxies(headers: Request::HEADER_X_FORWARDED_FOR | Request::HEADER_X_FORWARDED_PROTO);
         $middleware->append(SecurityHeaders::class);
+        $middleware->appendToGroup('web', EnforceSingleSession::class);
         $middleware->appendToGroup('web', RequireAdmin::class);
     })
     ->withExceptions(function (Exceptions $exceptions): void {

@@ -10,6 +10,7 @@ use App\Filament\Resources\Assessors\AssessorResource;
 use App\Filament\Resources\CertificationSchemes\CertificationSchemeResource;
 use App\Filament\Resources\GalleryItems\GalleryItemResource;
 use App\Filament\Resources\Tuks\TukResource;
+use App\Http\Middleware\EnforceSingleSession;
 use App\Models\SitePage;
 use Filament\Actions\Action;
 use Filament\Http\Middleware\Authenticate;
@@ -78,6 +79,7 @@ class AdminPanelProvider extends PanelProvider
                 AddQueuedCookiesToResponse::class,
                 StartSession::class,
                 AuthenticateSession::class,
+                EnforceSingleSession::class,
                 ShareErrorsFromSession::class,
                 PreventRequestForgery::class,
                 SubstituteBindings::class,

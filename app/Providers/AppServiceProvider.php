@@ -12,6 +12,7 @@ use App\Models\Tuk;
 use App\Models\User;
 use App\Observers\ContentDirectoryObserver;
 use App\Observers\MediaObserver;
+use App\Support\SingleSession;
 use Filament\Actions\Action;
 use Filament\Facades\Filament;
 use Filament\Forms\Components\FileUpload;
@@ -19,6 +20,8 @@ use Filament\Forms\Components\Repeater;
 use Filament\Tables\Table;
 use Google\Client as GoogleClient;
 use Google\Service\Drive as GoogleDriveService;
+use Illuminate\Auth\Events\Login;
+use Illuminate\Auth\Events\Logout;
 use Illuminate\Filesystem\FilesystemAdapter;
 use Illuminate\Foundation\Events\DiagnosingHealth;
 use Illuminate\Support\Facades\DB;
@@ -57,6 +60,18 @@ class AppServiceProvider extends ServiceProvider
         Event::listen(DiagnosingHealth::class, function (): void {
             foreach (['users', config('session.table', 'sessions'), config('cache.stores.database.table', 'cache'), config('cache.stores.database.lock_table') ?? 'cache_locks'] as $table) {
                 DB::table($table)->exists();
+            }
+        });
+
+        Event::listen(Login::class, function (Login $event): void {
+            if ($event->user instanceof User) {
+                SingleSession::claim($event->user);
+            }
+        });
+
+        Event::listen(Logout::class, function (Logout $event): void {
+            if ($event->user instanceof User) {
+                SingleSession::release($event->user);
             }
         });
 
