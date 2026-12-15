@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /informasi/alur-asesmen/*/preview
+
+Sitemap: https://lspglobal.id/sitemap.xml

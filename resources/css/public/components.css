@@ -1,0 +1,43 @@
+/* Internal hero & komponen bersama situs publik. */
+[x-cloak] { display: none !important; }
+.internal-hero { position: relative; isolation: isolate; overflow: hidden; background: var(--background); color: var(--text-heading); }
+.internal-hero--white { background: #fff; }
+.internal-hero__left,
+.internal-hero__right { position: absolute; z-index: -1; width: min(37vw, 500px); height: 100%; opacity: .44; pointer-events: none; }
+.internal-hero__left { left: -95px; bottom: -35px; color: var(--primary-400); mask-image: linear-gradient(to right, #000 18%, transparent 90%); }
+.internal-hero__right { right: -85px; top: -25px; color: var(--primary-600); transform: rotate(180deg); mask-image: linear-gradient(to right, #000 18%, transparent 90%); }
+.internal-hero__copy { max-width: 850px; margin: 0 auto; padding: var(--section-space) var(--page-gutter); text-align: center; }
+.internal-hero__copy h1 { font-size: var(--text-title); line-height: 1.15; font-weight: 800; letter-spacing: -.03em; color: var(--text-heading); text-wrap: balance; }
+.internal-hero__copy p { max-width: 65ch; margin: 16px auto 0; font-size: var(--text-intro); line-height: 1.65; color: var(--text-muted); text-wrap: pretty; }
+@media (max-width: 639px) {
+  .internal-hero__left,
+  .internal-hero__right { width: 58vw; opacity: .2; }
+  .internal-hero__left { left: -70px; }
+  .internal-hero__right { right: -70px; }
+}
+
+/* Halaman error 404 publik. */
+.public-error-section { padding: var(--section-space) var(--page-gutter); background: #fff; }
+.public-error-card { max-width: 640px; margin: 0 auto; padding: 36px 28px; border: 1px solid var(--color-divider); border-radius: 16px; background: var(--background); text-align: center; }
+.public-error-card p { color: var(--text-muted); }
+.public-error-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
+
+/* Banner peringatan global di bawah header (ikut sticky di dalam .site-header-shell). */
+.site-announcement, .site-announcement--amber { background: #fde68a; border-top: 1px solid #f59e0b; border-bottom: 3px solid #d97706; color: #78350f; }
+.site-announcement--amber .site-announcement-icon { color: #b45309; }
+.site-announcement--blue { background: #dbeafe; border-top: 1px solid #60a5fa; border-bottom: 3px solid #2563eb; color: #1e3a8a; }
+.site-announcement--blue .site-announcement-icon { color: #1d4ed8; }
+.site-announcement--red { background: #fee2e2; border-top: 1px solid #f87171; border-bottom: 3px solid #dc2626; color: #7f1d1d; }
+.site-announcement--red .site-announcement-icon { color: #b91c1c; }
+.site-announcement--green { background: #dcfce7; border-top: 1px solid #4ade80; border-bottom: 3px solid #16a34a; color: #14532d; }
+.site-announcement--green .site-announcement-icon { color: #15803d; }
+.site-announcement--slate { background: #e2e8f0; border-top: 1px solid #94a3b8; border-bottom: 3px solid #475569; color: #1e293b; }
+.site-announcement--slate .site-announcement-icon { color: #334155; }
+.site-announcement-inner { width: min(calc(100% - 2 * var(--page-gutter)), var(--content-width)); margin: auto; padding-block: 16px; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 1.0625rem; font-weight: 600; line-height: 1.5; text-align: center; }
+.site-announcement-icon { width: 24px; height: 24px; flex-shrink: 0; color: #b45309; }
+.site-announcement a { color: var(--primary-800); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.site-announcement a:hover { color: var(--primary-1000); }
+@media (max-width: 639px) {
+  .site-announcement-inner { align-items: flex-start; text-align: left; font-size: 0.875rem; line-height: 1.4; padding-block: 8px; gap: 8px; }
+  .site-announcement-icon { width: 18px; height: 18px; margin-top: 2px; }
+}

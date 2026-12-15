@@ -1,0 +1,18 @@
+@import 'tailwindcss' source(none);
+
+@source '../views/components/layouts/public.blade.php';
+@source '../views/components/public/**/*.blade.php';
+@source '../views/public/**/*.blade.php';
+@source '../views/livewire/public/**/*.blade.php';
+@source '../views/errors/*.blade.php';
+@source '../../public/js/public/**/*.js';
+
+@import './public/fonts.css';
+@import './public/base.css';
+@import './public/components.css';
+@import './public/partners.css';
+@import './public/contact.css';
+@import './public/schemes.css';
+@import './public/gallery.css';
+@import './public/information.css';
+@import './public/about.css';

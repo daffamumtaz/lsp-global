@@ -1,0 +1,43 @@
+{
+  "profile": {
+    "hook": "Lembaga Sertifikasi Profesi Teknologi Informasi dan Komunikasi Global (LSP TIK Global)",
+    "description": "<p><strong>PT LSP Teknologi Informasi dan Komunikasi Global</strong> berdiri pada tanggal <em>25 Februari 2020</em> dan merupakan perusahaan sertifikasi Sumber Daya Manusia yang fokus kepada bidang <em>Teknologi Informasi dan Komunikasi (TIK).</em></p><p>PT Teknologi Informasi dan Komunikasi Global didirikan oleh para praktisi pelatihan dan sertifikasi pada bidang Teknologi Informasi, Audit Keamanan Informasi, Cyber Security dan Data Analyst pada tahun <em>2020.</em></p><p>PT Teknologi Informasi dan Komunikasi Global didirikan atas kesamaan visi dan misi dari para pendiri untuk membentuk sebuah perusahaan pelatihan dan sertifikasi untuk membantu menyiapkan Sumber Daya Manusia Indonesia yang Unggul dan Kompeten.</p>",
+    "photo_path": null,
+    "photo_two_path": null,
+    "photo_three_path": null
+  },
+  "vision": {
+    "hook": "Visi & Misi Kami",
+    "vision": "<p>Menjadi Lembaga Sertifikasi Profesi yang Independen, Profesional dan Terpercaya dengan Kinerja Prima di Tingkat Regional, Nasional dan Internasional</p>",
+    "mission": "<ol><li>Menyelenggarakan sertifikasi kompetensi tenaga kerja yang independen dan profesional;</li><li>Mendukung pengembangan sumber daya manusia guna menyediakan tenaga kerja yang handal;</li><li>Menetapkan kompetensi sumber daya manusia melalui prosedur sertifikasi profesi;</li><li>Menjamin mutu dengan menjaga proses sertifikasi sesuai dengan standar yang berlaku;</li><li>Mengembangkan jejaring dan kerjasama yang sinergis dengan pemangku kepentingan.</li></ol>"
+  },
+  "certificates": [
+    {
+      "id": 1,
+      "title": "Sertifikat Lisensi",
+      "description": "LSP TIK Global disahkan melalui Surat Keputusan Ketua BNSP Nomor Kep 1152/BNSP/VI/2022 tentang Lisensi Kepada Lembaga Sertifikasi Profesi Teknologi Informasi dan Komunikasi Global dengan Nomor Lisensi BNSP-LSP-2150-ID dengan masa berlaku 10 Juni 2027",
+      "image_path": null,
+      "fallback_image": "license-certificate.png",
+      "visible": true,
+      "number": "BNSP-LSP-2150-ID"
+    },
+    {
+      "id": 2,
+      "title": "Lisensi Jarak Jauh",
+      "description": "LSP TIK Global disahkan melalui Surat Keputusan Ketua BNSP Nomor Kep 1356/BNSP/VI/2025 tentang Pelaksanaan Sertifikasi Kompetensi jarak Jauh dan Penggunaan Nirkertas (Paperless)",
+      "image_path": null,
+      "fallback_image": "remote-license.png",
+      "visible": true,
+      "number": "Kep 1356/BNSP/VI/2025"
+    },
+    {
+      "id": 3,
+      "title": "Tanda Register BSSN",
+      "description": "LSP TIK Global juga mendapatkan register BSSN sebagai Lembaga Sertifikasi Profesi Bidang Keamanan Siber, dengan Nomor: SERT.876/BSSN/D1/PB 05.03/08/2022",
+      "image_path": null,
+      "fallback_image": "bssn-registration.png",
+      "visible": true,
+      "number": "SERT.876/BSSN/D1/PB 05.03/08/2022"
+    }
+  ]
+}

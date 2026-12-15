@@ -1,0 +1,120 @@
+/* Halaman Tentang Kami & Bagan Struktur Organisasi. */
+.about-profile { padding: clamp(48px, 5vw, 72px) var(--page-gutter) var(--section-space); background: #fff; }
+.about-profile-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 48px; align-items: start; max-width: var(--content-width); margin: auto; }
+.about-profile-visual { position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 2vw, 24px); aspect-ratio: 1.02; }
+.about-profile-photo { position: relative; min-width: 0; min-height: 0; border-radius: clamp(14px, 2vw, 24px); overflow: hidden; background: #f5f9fb; cursor: zoom-in; padding: 0; border: 0; }
+.about-profile-photo:first-child { grid-row: 1 / 3; align-self: start; height: 76%; }
+.about-profile-photo:nth-child(2) { margin-top: 14%; }
+.about-profile-image,
+.about-default-photo { object-fit: cover; width: 100%; height: 100%; transition: transform 180ms; }
+.about-profile-image { position: absolute; inset: 0; }
+.about-default-photo { display: block; background-repeat: no-repeat; }
+.about-photo-hint { position: absolute; inset: auto 0 0; padding: 12px; background: color-mix(in oklab, var(--primary-900) 92%, transparent); color: white; font-size: 14px; opacity: 0; transition: opacity 180ms; text-align: center; }
+.about-profile-photo:focus-visible { outline: 3px solid var(--primary-600); outline-offset: 4px; }
+.about-profile-photo:focus-visible .about-photo-hint { opacity: 1; }
+@media (hover: hover) {
+  .about-profile-photo:hover .about-profile-image,
+  .about-profile-photo:hover .about-default-photo { transform: scale(1.04); }
+  .about-profile-photo:hover .about-photo-hint { opacity: 1; }
+}
+html[data-motion="reduced"] .about-profile-image,
+html[data-motion="reduced"] .about-default-photo,
+html[data-motion="reduced"] .about-photo-hint { transition: none; }
+html[data-motion="reduced"] .about-profile-photo:hover .about-profile-image,
+html[data-motion="reduced"] .about-profile-photo:hover .about-default-photo { transform: none; }
+
+.about-profile-copy h2,
+.about-section-title,
+.about-structure-heading h2 { color: var(--text-heading); font-size: var(--text-section); font-weight: 800; line-height: 1.15; letter-spacing: -.03em; text-wrap: balance; }
+.about-profile-text { margin-top: 20px; color: var(--text-muted); font-size: var(--text-body); line-height: 1.75; text-align: justify; }
+.about-profile-text p + p { margin-top: 16px; }
+.about-profile-text em { color: var(--text-heading); }
+.about-section-inner { width: min(calc(100% - 2 * var(--page-gutter)), var(--content-width)); margin: auto; }
+.about-section-title { text-align: center; }
+.about-vision,
+.about-structure,
+.about-legal { padding-block: var(--section-space); }
+.about-vision,
+.about-legal { background: var(--background); }
+.about-structure { background: #fff; }
+.about-vision-cards,
+.about-license-cards { display: grid; gap: var(--card-gap); margin-top: 32px; }
+.about-license-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; align-items: stretch; }
+.about-quote-card { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 20px; padding: var(--card-padding); border: 1px solid #e2e8e8; border-radius: 12px; background: #fff; }
+.about-quote-icon { width: 48px; height: auto; }
+.about-quote-content h3,
+.about-license-content h3,
+.about-license-content [role="heading"] { color: var(--text-heading); font-size: var(--text-subheading); font-weight: 700; line-height: 1.4; }
+.about-rich-text,
+.about-license-content p { margin-top: 12px; color: var(--text-muted); font-size: var(--text-body); line-height: 1.75; }
+.about-rich-text p + p,
+.about-rich-text li + li { margin-top: 8px; }
+.about-structure-heading,
+.about-legal-heading { max-width: 780px; margin: auto; text-align: center; }
+.about-structure-heading p,
+.about-legal-heading p { margin-top: 16px; color: var(--text-muted); font-size: var(--text-intro); line-height: 1.6; }
+.about-structure-image-wrap { overflow: hidden; margin: 32px auto 0; border: 1px solid #e2e8e8; border-radius: 12px; background: #fff; }
+.about-license-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: start; align-content: start; padding: var(--card-padding); border: 1px solid #e2e8e8; border-radius: 12px; background: #fff; }
+.about-license-image { display: block; margin-inline: auto; width: 180px; height: 242px; object-fit: contain; }
+.about-license-content p { max-width: 70ch; }
+.about-license-content p:not(.about-license-number) { text-align: justify; }
+.about-license-content { color: var(--text-muted); }
+.about-license-content .about-license-number { color: var(--primary-600); font-weight: 600; }
+.about-license-content > span { display: block; }
+.about-license-content > span:not([role="heading"]) { margin-top: 12px; font-size: var(--text-body); line-height: 1.75; }
+.about-rich-text ul,
+.about-profile-text ul { padding-left: 1.5em; list-style: disc; }
+.about-rich-text ol,
+.about-profile-text ol { padding-left: 1.5em; list-style: decimal; }
+.about-rich-text a,
+.about-profile-text a { color: var(--text-heading); }
+.about-rich-text,
+.about-profile-text,
+.about-license-content { overflow-wrap: anywhere; }
+.about-empty { color: var(--text-muted); text-align: center; padding: 32px; }
+
+@media (max-width: 1023px) {
+  .about-profile-inner { gap: 28px; }
+}
+@media (max-width: 767px) {
+  .about-profile-inner { grid-template-columns: 1fr; }
+  .about-license-cards { grid-template-columns: 1fr; }
+  .about-profile-visual { width: 100%; max-width: 596px; margin-inline: auto; }
+  .about-quote-card { grid-template-columns: 32px minmax(0, 1fr); gap: 12px; }
+  .about-quote-icon { width: 32px; }
+  .about-license-image { width: 120px; height: 162px; }
+}
+@media (max-width: 479px) {
+  .about-license-card { grid-template-columns: 1fr; }
+  .about-license-image { width: 160px; height: 215px; margin-inline: auto; }
+}
+
+/* Bagan Struktur Organisasi */
+.org-chart { overflow: hidden; background: #fff; }
+.org-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 20px 24px; border-bottom: 1px solid #e2e8e8; }
+.org-toolbar strong { display: block; color: var(--primary-900); font-size: 18px; }
+.org-toolbar span { color: var(--text-muted); font-size: 15px; }
+.org-hint { padding: 12px 24px; color: var(--text-muted); font-size: 15px; }
+.org-viewport { position: relative; height: clamp(460px, 54vw, 660px); background: #fff; overflow: hidden; }
+.org-canvas { position: relative; width: 100%; height: 100%; overflow: hidden; cursor: grab; touch-action: none; }
+.org-canvas.org-canvas--dragging { cursor: grabbing; user-select: none; }
+.org-stage { position: absolute; top: 0; left: 0; transform-origin: 0 0; }
+.org-edges { position: absolute; top: 0; left: 0; overflow: visible; pointer-events: none; }
+.org-edges path { fill: none; stroke: #91a5b2; stroke-width: 1.5; }
+.org-edges path.org-edge--dashed { stroke-dasharray: 6 4; }
+.org-controls { position: absolute; left: 16px; bottom: 16px; z-index: 5; display: flex; gap: 8px; }
+.org-controls button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 44px; min-height: 44px; padding: 8px 14px; border: 1px solid var(--primary-200); border-radius: 8px; color: var(--primary-700); background: #fff; font-size: 15px; cursor: pointer; }
+.org-controls button:hover { background: var(--primary-50); color: var(--primary-800); border-color: var(--primary-600); }
+.org-controls button:focus-visible { outline: 3px solid var(--primary-400); outline-offset: 3px; }
+.org-controls svg { width: 18px; height: 18px; }
+.org-node { position: absolute; display: flex; flex-direction: column; justify-content: center; width: 280px; min-height: 132px; padding: 20px; border-top: 4px solid var(--primary-600); background: var(--primary-50); text-align: center; overflow-wrap: anywhere; }
+.org-node h3 { color: var(--primary-900); font-size: 17px; font-weight: 750; line-height: 1.3; text-transform: uppercase; }
+.org-members { margin-top: 10px; }
+.org-node p { color: var(--primary-700); font-size: 16px; line-height: 1.4; }
+.org-members p + p { margin-top: 4px; }
+.org-empty { padding: 48px 24px; text-align: center; color: #53686f; }
+@media (max-width: 600px) {
+  .org-toolbar { padding: 16px 20px; }
+  .org-hint { padding: 12px 20px; }
+  .org-viewport { height: clamp(240px, 64vw, 340px); }
+}

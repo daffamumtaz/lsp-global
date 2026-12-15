@@ -1,0 +1,713 @@
+{
+  "batch": "scheme-requirements-20261207",
+  "source": "Google Drive folder Skema (52 PDF Subbab 9.1.2.5/9.1.2.6 LSP P-3) + 2 dokumen Klaster terverifikasi BNSP",
+  "schemes": [
+    {
+      "id": 1,
+      "slug": "junior-coder",
+      "name": "PEMIMPIN TEKNOLOGI (CHIEF TECHNOLOGY OFFICER)",
+      "basic_requirements": [
+        "Fotokopi Ijazah pada program Doktor/Doktor Terapan program studi relevan pada Area Fungsi Pengembangan Produk Digital (Digital Product Development); atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Pemimpin Teknologi (Chief Technology Officer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Pemimpin Teknologi (Chief Technology Officer)/Surat Tugas yang relevan dengan jabatan Pemimpin Teknologi (Chief Technology Officer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Pemimpin Teknologi (Chief Technology Officer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 2,
+      "slug": "pengembang-web-pratama-junior-web-developer",
+      "name": "ASISTEN PENGEMBANG WEB (ASSISTANT WEB DEVELOPER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Asisten Pengembang Web (Assistant Web Developer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Pengembangan Produk Digital (Digital Product Development) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Asisten Pengembang Web (Assistant Web Developer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Asisten Pengembang Web (Assistant Web Developer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Asisten Pengembang Web (Assistant Web Developer)/Surat Tugas yang relevan dengan jabatan Asisten Pengembang Web (Assistant Web Developer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Asisten Pengembang Web (Assistant Web Developer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 3,
+      "slug": "pemrogram-mobil-pratama-junior-mobile-programmer",
+      "name": "PEMROGRAM MOBILE MUDA (ASSOCIATE MOBILE PROGRAMMER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Pemrogram Mobile Muda (Associate Mobile Programmer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Pengembangan Produk Digital (Digital Product Development) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Pemrogram Mobile Muda (Associate Mobile Programmer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Pemrogram Mobile Muda (Associate Mobile Programmer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Pemrogram Mobile Muda (Associate Mobile Programmer)/Surat Tugas yang relevan dengan jabatan Pemrogram Mobile Muda (Associate Mobile Programmer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Pemrogram Mobile Muda (Associate Mobile Programmer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 4,
+      "slug": "network-administrasi-muda-junior-network-administrator",
+      "name": "ASISTEN ADMINISTRATOR JARINGAN (ASSISTANT NETWORK ADMINISTRATOR)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Asisten Administrator Jaringan (Assistant Network Administrator) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Teknologi dan Infrastruktur (Infrastructure and Technology) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Asisten Administrator Jaringan (Assistant Network Administrator) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Asisten Administrator Jaringan (Assistant Network Administrator) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Asisten Administrator Jaringan (Assistant Network Administrator)/Surat Tugas yang relevan dengan jabatan Asisten Administrator Jaringan (Assistant Network Administrator); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Asisten Administrator Jaringan (Assistant Network Administrator) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 5,
+      "slug": "teknisi-muda-jaringan-komputer",
+      "name": "ASISTEN TEKNISI JARINGAN KOMPUTER (ASSISTANT COMPUTER NETWORK TECHNICIAN)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Asisten Teknisi Jaringan Komputer (Assistant Computer Network Technician) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Teknologi dan Infrastruktur (Infrastructure and Technology) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Asisten Teknisi Jaringan Komputer (Assistant Computer Network Technician) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Asisten Teknisi Jaringan Komputer (Assistant Computer Network Technician) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Asisten Teknisi Jaringan Komputer (Assistant Computer Network Technician)/Surat Tugas yang relevan dengan jabatan Asisten Teknisi Jaringan Komputer (Assistant Computer Network Technician); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Asisten Teknisi Jaringan Komputer (Assistant Computer Network Technician) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 6,
+      "slug": "junior-office-operator",
+      "name": "STAF OPERATOR PERKANTORAN (COMPUTER OPERATOR STAFF)",
+      "basic_requirements": [
+        "Fotokopi Rapor Siswa SMK Bidang Keahlian Teknologi Informasi/Program Keahlian Manajemen Perkantoran dan Layanan Bisnis, yang tercantum mata pelajaran mencakup seluruh unit kompetensi pada okupasi Staf Operator Perkantoran (Computer Operator Staff) dan Fotokopi Surat Keterangan/Sertifikat Prakerin/PKL pada Area Fungsi Layanan Teknologi Informasi (Information Technology Services); atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Staf Operator Perkantoran (Computer Operator Staff) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Staf Operator Perkantoran (Computer Operator Staff)/Surat Tugas yang relevan dengan jabatan Staf Operator Perkantoran (Computer Operator Staff); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Staf Operator Perkantoran (Computer Operator Staff) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": [
+        "Fotokopi KTP/Kartu Keluarga",
+        "Pas Photo 3x4 background merah"
+      ],
+      "license_status": null
+    },
+    {
+      "id": 9,
+      "slug": "enterprise-architect",
+      "name": "ARSITEK PERUSAHAAN (ENTERPRISE ARCHITECT)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Arsitek Perusahaan (Enterprise Architect) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Tata Kelola Teknologi Informasi (IT Governance) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Arsitek Perusahaan (Enterprise Architect) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Arsitek Perusahaan (Enterprise Architect) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Arsitek Perusahaan (Enterprise Architect)/Surat Tugas yang relevan dengan jabatan Arsitek Perusahaan (Enterprise Architect); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Arsitek Perusahaan (Enterprise Architect) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 10,
+      "slug": "junior-cyber-security",
+      "name": "PELAKSANA KEAMANAN INFORMASI (JUNIOR INFORMATION SECURITY)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Pelaksana Keamanan Informasi (Junior Information Security) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Keamanan Informasi dan Siber (Information and Cyber Security) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Pelaksana Keamanan Informasi (Junior Information Security) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Pelaksana Keamanan Informasi (Junior Information Security) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Pelaksana Keamanan Informasi (Junior Information Security)/Surat Tugas yang relevan dengan jabatan Pelaksana Keamanan Informasi (Junior Information Security); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Pelaksana Keamanan Informasi (Junior Information Security) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 11,
+      "slug": "cybersecurity-analystcybersecurity-incident-analyst",
+      "name": "ANALIS KEAMANAN INFORMASI (INFORMATION SECURITY ANALYST)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Analis Keamanan Informasi (Information Security Analyst) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Keamanan Informasi dan Siber (Information and Cyber Security) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Analis Keamanan Informasi (Information Security Analyst) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Analis Keamanan Informasi (Information Security Analyst) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Analis Keamanan Informasi (Information Security Analyst)/Surat Tugas yang relevan dengan jabatan Analis Keamanan Informasi (Information Security Analyst); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Analis Keamanan Informasi (Information Security Analyst) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 13,
+      "slug": "manager-audit-teknologi-informasi-it-audit-manager",
+      "name": "MANAJER AUDIT TI (IT AUDIT MANAGER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister/Magister Terapan program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Manajer Audit TI (IT Audit Manager) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Tata Kelola Teknologi Informasi (IT Governance) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Manajer Audit TI (IT Audit Manager) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Manajer Audit TI (IT Audit Manager) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Manajer Audit TI (IT Audit Manager)/Surat Tugas yang relevan dengan jabatan Manajer Audit TI (IT Audit Manager); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Manajer Audit TI (IT Audit Manager) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 17,
+      "slug": "data-analyst",
+      "name": "ANALIS DATA (DATA ANALYST)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Analis Data (Data Analyst) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Analis Data (Data Analyst) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Analis Data (Data Analyst) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Analis Data (Data Analyst)/Surat Tugas yang relevan dengan jabatan Analis Data (Data Analyst); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Analis Data (Data Analyst) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 18,
+      "slug": "staf-operasi-pusat-data-data-center-operations-staff",
+      "name": "ASISTEN TEKNISI PUSAT DATA (ASSISTANT DATA CENTER TECHNICIAN)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Asisten Teknisi Pusat Data (Assistant Data Center Technician) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Teknologi dan Infrastruktur (Infrastructure and Technology) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Asisten Teknisi Pusat Data (Assistant Data Center Technician) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Asisten Teknisi Pusat Data (Assistant Data Center Technician) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Asisten Teknisi Pusat Data (Assistant Data Center Technician)/Surat Tugas yang relevan dengan jabatan Asisten Teknisi Pusat Data (Assistant Data Center Technician); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Asisten Teknisi Pusat Data (Assistant Data Center Technician) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 19,
+      "slug": "associate-data-analyst",
+      "name": "ANALIS DATA MUDA (ASSOCIATE DATA ANALYST)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Analis Data Muda (Associate Data Analyst) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Analis Data Muda (Associate Data Analyst) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Analis Data Muda (Associate Data Analyst) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Analis Data Muda (Associate Data Analyst)/Surat Tugas yang relevan dengan jabatan Analis Data Muda (Associate Data Analyst); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Analis Data Muda (Associate Data Analyst) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 20,
+      "slug": "juniorassociate-data-engineer",
+      "name": "INSINYUR DATA MUDA (ASSOCIATE DATA ENGINEER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Insinyur Data Muda (Associate Data Engineer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Insinyur Data Muda (Associate Data Engineer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Insinyur Data Muda (Associate Data Engineer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Insinyur Data Muda (Associate Data Engineer)/Surat Tugas yang relevan dengan jabatan Insinyur Data Muda (Associate Data Engineer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Insinyur Data Muda (Associate Data Engineer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 21,
+      "slug": "juniorassociate-data-scientist",
+      "name": "ILMUWAN DATA MUDA (ASSOCIATE DATA SCIENTIST)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Ilmuwan Data Muda (Associate Data Scientist) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Ilmuwan Data Muda (Associate Data Scientist) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Ilmuwan Data Muda (Associate Data Scientist) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Ilmuwan Data Muda (Associate Data Scientist)/Surat Tugas yang relevan dengan jabatan Ilmuwan Data Muda (Associate Data Scientist); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Ilmuwan Data Muda (Associate Data Scientist) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 22,
+      "slug": "business-intelligence-analyst",
+      "name": "ANALIS INTELIJEN BISNIS (BUSINESS INTELLIGENCE ANALYST)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Analis Intelijen Bisnis (Business Intelligence Analyst) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Analis Intelijen Bisnis (Business Intelligence Analyst) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Analis Intelijen Bisnis (Business Intelligence Analyst) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Analis Intelijen Bisnis (Business Intelligence Analyst)/Surat Tugas yang relevan dengan jabatan Analis Intelijen Bisnis (Business Intelligence Analyst); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Analis Intelijen Bisnis (Business Intelligence Analyst) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 23,
+      "slug": "database-administrator",
+      "name": "ADMINISTRATOR BASIS DATA (DATABASE ADMINISTRATOR)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Administrator Basis Data (Database Administrator) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Administrator Basis Data (Database Administrator) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Administrator Basis Data (Database Administrator) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Administrator Basis Data (Database Administrator)/Surat Tugas yang relevan dengan jabatan Administrator Basis Data (Database Administrator); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Administrator Basis Data (Database Administrator) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 24,
+      "slug": "ilmuwan-data-data-scientist",
+      "name": "ILMUWAN DATA (DATA SCIENTIST)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister/Magister Terapan program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Ilmuwan Data (Data Scientist) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Ilmuwan Data (Data Scientist) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Ilmuwan Data (Data Scientist) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Ilmuwan Data (Data Scientist)/Surat Tugas yang relevan dengan jabatan Ilmuwan Data (Data Scientist); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Ilmuwan Data (Data Scientist) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 25,
+      "slug": "insinyur-data-data-engineer",
+      "name": "INSINYUR DATA (DATA ENGINEER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister/Magister Terapan program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Insinyur Data (Data Engineer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Insinyur Data (Data Engineer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Insinyur Data (Data Engineer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Insinyur Data (Data Engineer)/Surat Tugas yang relevan dengan jabatan Insinyur Data (Data Engineer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Insinyur Data (Data Engineer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 26,
+      "slug": "chief-data-scientist",
+      "name": "KEPALA ILMUWAN DATA (LEAD DATA SCIENTIST)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Doktor/Doktor Terapan program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Kepala Ilmuwan Data (Lead Data Scientist) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Kepala Ilmuwan Data (Lead Data Scientist) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Kepala Ilmuwan Data (Lead Data Scientist) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Kepala Ilmuwan Data (Lead Data Scientist)/Surat Tugas yang relevan dengan jabatan Kepala Ilmuwan Data (Lead Data Scientist); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Kepala Ilmuwan Data (Lead Data Scientist) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 27,
+      "slug": "junior-penetration-tester",
+      "name": "PENGUJI KEAMANAN SIBER PERTAMA (JUNIOR PENETRATION TESTER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Penguji Keamanan Siber Pertama (Junior Penetration Tester) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Keamanan Informasi dan Siber (Information and Cyber Security) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Penguji Keamanan Siber Pertama (Junior Penetration Tester) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Penguji Keamanan Siber Pertama (Junior Penetration Tester) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Penguji Keamanan Siber Pertama (Junior Penetration Tester)/Surat Tugas yang relevan dengan jabatan Penguji Keamanan Siber Pertama (Junior Penetration Tester); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Penguji Keamanan Siber Pertama (Junior Penetration Tester) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 28,
+      "slug": "penetration-tester",
+      "name": "PENGUJI KEAMANAN SIBER (PENETRATION TESTER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Penguji Keamanan Siber (Penetration Tester) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Keamanan Informasi dan Siber (Information and Cyber Security) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Penguji Keamanan Siber (Penetration Tester) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Penguji Keamanan Siber (Penetration Tester) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Penguji Keamanan Siber (Penetration Tester)/Surat Tugas yang relevan dengan jabatan Penguji Keamanan Siber (Penetration Tester); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Penguji Keamanan Siber (Penetration Tester) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 29,
+      "slug": "asisten-auditor-keamanan-informasi",
+      "name": "ASISTEN AUDITOR KEAMANAN INFORMASI (ASSISTANT INFORMATION SECURITY AUDITOR)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Asisten Auditor Keamanan Informasi (Assistant Information Security Auditor) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Keamanan Informasi dan Siber (Information and Cyber Security) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Asisten Auditor Keamanan Informasi (Assistant Information Security Auditor) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Asisten Auditor Keamanan Informasi (Assistant Information Security Auditor) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Asisten Auditor Keamanan Informasi (Assistant Information Security Auditor)/Surat Tugas yang relevan dengan jabatan Asisten Auditor Keamanan Informasi (Assistant Information Security Auditor); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Asisten Auditor Keamanan Informasi (Assistant Information Security Auditor) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 30,
+      "slug": "auditor-keamanan-informasi",
+      "name": "AUDITOR KEAMANAN INFORMASI (INFORMATION SECURITY AUDITOR)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Auditor Keamanan Informasi (Information Security Auditor) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Keamanan Informasi dan Siber (Information and Cyber Security) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Auditor Keamanan Informasi (Information Security Auditor) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Auditor Keamanan Informasi (Information Security Auditor) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Auditor Keamanan Informasi (Information Security Auditor)/Surat Tugas yang relevan dengan jabatan Auditor Keamanan Informasi (Information Security Auditor); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Auditor Keamanan Informasi (Information Security Auditor) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 33,
+      "slug": "advance-office-operator",
+      "name": "TEKNISI OPERATOR KOMPUTER (COMPUTER OPERATOR TECHNICIAN)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Teknisi Operator Komputer (Computer Operator Technician) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Layanan Teknologi Informasi (Information Technology Services) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Teknisi Operator Komputer (Computer Operator Technician) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Teknisi Operator Komputer (Computer Operator Technician) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Teknisi Operator Komputer (Computer Operator Technician)/Surat Tugas yang relevan dengan jabatan Teknisi Operator Komputer (Computer Operator Technician); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Teknisi Operator Komputer (Computer Operator Technician) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 36,
+      "slug": "data-management-staff",
+      "name": "TEKNISI MANAJEMEN DATA (DATA MANAGEMENT TECHNICIAN)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Teknisi Manajemen Data (Data Management Technician) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Teknisi Manajemen Data (Data Management Technician) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Teknisi Manajemen Data (Data Management Technician) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Teknisi Manajemen Data (Data Management Technician)/Surat Tugas yang relevan dengan jabatan Teknisi Manajemen Data (Data Management Technician); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Teknisi Manajemen Data (Data Management Technician) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 37,
+      "slug": "supevisour-pengelola-layanan-it-itsm-supervisor",
+      "name": "SUPERVISOR LAYANAN TI (IT SERVICE SUPERVISOR)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Supervisor Layanan TI (IT Service Supervisor) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Layanan Teknologi Informasi (Information Technology Services) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Supervisor Layanan TI (IT Service Supervisor) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Supervisor Layanan TI (IT Service Supervisor) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Supervisor Layanan TI (IT Service Supervisor)/Surat Tugas yang relevan dengan jabatan Supervisor Layanan TI (IT Service Supervisor); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Supervisor Layanan TI (IT Service Supervisor) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 38,
+      "slug": "staf-operasi-layanan-it",
+      "name": "PENGELOLA LAYANAN TI MUDA (ASSOCIATE IT SERVICE OPERATOR)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Pengelola Layanan TI Muda (Associate IT Service Operator) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Layanan Teknologi Informasi (Information Technology Services) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Pengelola Layanan TI Muda (Associate IT Service Operator) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Pengelola Layanan TI Muda (Associate IT Service Operator) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Pengelola Layanan TI Muda (Associate IT Service Operator)/Surat Tugas yang relevan dengan jabatan Pengelola Layanan TI Muda (Associate IT Service Operator); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Pengelola Layanan TI Muda (Associate IT Service Operator) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 40,
+      "slug": "manajer-arsitektur-perusahaan-enterprise-architecture-manager",
+      "name": "MANAJER ARSITEKTUR PERUSAHAAN (ENTERPRISE ARCHITECTURE MANAGER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister/Magister Terapan program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Manajer Arsitektur Perusahaan (Enterprise Architecture Manager) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Tata Kelola Teknologi Informasi (IT Governance) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Manajer Arsitektur Perusahaan (Enterprise Architecture Manager) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Manajer Arsitektur Perusahaan (Enterprise Architecture Manager) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Manajer Arsitektur Perusahaan (Enterprise Architecture Manager)/Surat Tugas yang relevan dengan jabatan Manajer Arsitektur Perusahaan (Enterprise Architecture Manager); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Manajer Arsitektur Perusahaan (Enterprise Architecture Manager) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 41,
+      "slug": "manajer-rekayasa-perangkat-lunak-software-engineering-manager",
+      "name": "MANAJER REKAYASA PERANGKAT LUNAK (SOFTWARE ENGINEERING MANAGER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi okupasi Manajer Rekayasa Perangkat Lunak (Software Engineering Manager) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Pengembangan Produk Digital (Digital Product Development) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Manajer Rekayasa Perangkat Lunak (Software Engineering Manager) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Manajer Rekayasa Perangkat Lunak (Software Engineering Manager) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Manajer Rekayasa Perangkat Lunak (Software Engineering Manager)/Surat Tugas yang relevan dengan jabatan Manajer Rekayasa Perangkat Lunak (Software Engineering Manager); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Manajer Rekayasa Perangkat Lunak (Software Engineering Manager) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 42,
+      "slug": "insinyur-perangkat-lunak-software-engineer",
+      "name": "INSINYUR PERANGKAT LUNAK (SOFTWARE ENGINEER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Insinyur Perangkat Lunak (Software Engineer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Pengembangan Produk Digital (Digital Product Development) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Insinyur Perangkat Lunak (Software Engineer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Insinyur Perangkat Lunak (Software Engineer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Insinyur Perangkat Lunak (Software Engineer)/Surat Tugas yang relevan dengan jabatan Insinyur Perangkat Lunak (Software Engineer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Insinyur Perangkat Lunak (Software Engineer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 43,
+      "slug": "analis-program-program-analyst",
+      "name": "ANALIS PROGRAM (PROGRAM ANALYST)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada jabatan Analis Program (Program Analyst) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Pengembangan Produk Digital (Digital Product Development) / minimal 2 (dua) rekaman hasil proyek sesuai dengan okupasi Analis Program (Program Analyst) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Analis Program (Program Analyst) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Analis Program (Program Analyst)/Surat Tugas yang relevan dengan Analis Program (Program Analyst); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Analis Program (Program Analyst) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 44,
+      "slug": "pengembang-frontend-frontend-developer",
+      "name": "PENGEMBANG FRONTEND (FRONTEND DEVELOPER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Pengembang Frontend (Frontend Developer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Pengembangan Produk Digital (Digital Product Development) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Pengembang Frontend (Frontend Developer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Pengembang Frontend (Frontend Developer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Pengembang Frontend (Frontend Developer)/Surat Tugas yang relevan dengan Pengembang Frontend (Frontend Developer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Pengembang Frontend (Frontend Developer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 45,
+      "slug": "supervisor-pemrogram-mobile-mobile-programmer-supervisor",
+      "name": "SUPERVISOR PEMROGRAM MOBILE (MOBILE PROGRAMMER SUPERVISOR)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Supervisor Pemrogram Mobile (Mobile Programmer Supervisor) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Pengembangan Produk Digital (Digital Product Development) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Supervisor Pemrogram Mobile (Mobile Programmer Supervisor) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Supervisor Pemrogram Mobile (Mobile Programmer Supervisor) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Supervisor Pemrogram Mobile (Mobile Programmer Supervisor)/Surat Tugas yang relevan dengan jabatan Supervisor Pemrogram Mobile (Mobile Programmer Supervisor); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Supervisor Pemrogram Mobile (Mobile Programmer Supervisor) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 46,
+      "slug": "analis-sistem-system-analyst",
+      "name": "ANALIS SISTEM (SYSTEM ANALYST)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Analis Sistem (System Analyst) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Pengembangan Produk Digital (Digital Product Development) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Analis Sistem (System Analyst) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Analis Sistem (System Analyst) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Analis Sistem (System Analyst)/Surat Tugas yang relevan dengan jabatan Analis Sistem (System Analyst); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Analis Sistem (System Analyst) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 47,
+      "slug": "pemimpin-data-chief-data-officer",
+      "name": "PEMIMPIN DATA (CHIEF DATA OFFICER)",
+      "basic_requirements": [
+        "Fotokopi Ijazah pada program Doktor/Doktor Terapan program studi relevan pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence); atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Pemimpin Data (Chief Data Officer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Pemimpin Data (Chief Data Officer)/Surat Tugas yang relevan dengan jabatan Pemimpin Data (Chief Data Officer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Pemimpin Data (Chief Data Officer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 48,
+      "slug": "insinyur-pembelajaran-mesin-machine-learning-engineer",
+      "name": "INSINYUR PEMBELAJARAN MESIN (MACHINE LEARNING ENGINEER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister/Magister Terapan program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Insinyur Pembelajaran Mesin (Machine Learning Engineer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Insinyur Pembelajaran Mesin (Machine Learning Engineer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Insinyur Pembelajaran Mesin (Machine Learning Engineer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Insinyur Pembelajaran Mesin (Machine Learning Engineer)/Surat Tugas yang relevan dengan jabatan Insinyur Pembelajaran Mesin (Machine Learning Engineer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Insinyur Pembelajaran Mesin (Machine Learning Engineer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 49,
+      "slug": "insinyur-kecerdasan-artifisial-ai-engineer",
+      "name": "INSINYUR KECERDASAN ARTIFISIAL (AI ENGINEER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister/Magister Terapan program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Insinyur Kecerdasan Artifisial (AI Engineer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Insinyur Kecerdasan Artifisial (AI Engineer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Insinyur Kecerdasan Artifisial (AI Engineer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Insinyur Kecerdasan Artifisial (AI Engineer)/Surat Tugas yang relevan dengan jabatan Insinyur Kecerdasan Artifisial (AI Engineer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Insinyur Kecerdasan Artifisial (AI Engineer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 50,
+      "slug": "supervisor-ilmuwan-data-data-scientist-supervisor",
+      "name": "SUPERVISOR ILMUWAN DATA (DATA SCIENTIST SUPERVISOR)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Supervisor Ilmuwan Data (Data Scientist Supervisor) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Sains Data-Kecerdasan Artifisial (Data Science-Artificial Intelligence) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Supervisor Ilmuwan Data (Data Scientist Supervisor) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Supervisor Ilmuwan Data (Data Scientist Supervisor) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Supervisor Ilmuwan Data (Data Scientist Supervisor)/Surat Tugas yang relevan dengan jabatan Supervisor Ilmuwan Data (Data Scientist Supervisor); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Supervisor Ilmuwan Data (Data Scientist Supervisor) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 51,
+      "slug": "manajer-keamanan-informasi-information-security-manager",
+      "name": "MANAJER KEAMANAN INFORMASI (INFORMATION SECURITY MANAGER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister/Magister Terapan program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Manajer Keamanan Informasi (Information Security Manager) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Keamanan Informasi dan Siber (Information and Cyber Security) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Manajer Keamanan Informasi (Information Security Manager) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Manajer Keamanan Informasi (Information Security Manager) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Manajer Keamanan Informasi (Information Security Manager)/Surat Tugas yang relevan dengan jabatan Manajer Keamanan Informasi (Information Security Manager); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Manajer Keamanan Informasi (Information Security Manager) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 52,
+      "slug": "penguji-keamanan-siber-madya-senior-penetration-tester",
+      "name": "PENGUJI KEAMANAN SIBER MADYA (SENIOR PENETRATION TESTER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister/Magister Terapan program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Penguji Keamanan Siber Madya (Senior Penetration Tester) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Keamanan Informasi dan Siber (Information and Cyber Security) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Penguji Keamanan Siber Madya (Senior Penetration Tester) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Penguji Keamanan Siber Madya (Senior Penetration Tester) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Penguji Keamanan Siber Madya (Senior Penetration Tester)/Surat Tugas yang relevan dengan jabatan Penguji Keamanan Siber Madya (Senior Penetration Tester); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Penguji Keamanan Siber Madya (Senior Penetration Tester) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 53,
+      "slug": "pejabat-kesadaran-keamanan-siber-cybersecurity-awareness-officer",
+      "name": "PEJABAT KESADARAN KEAMANAN SIBER (CYBERSECURITY AWARENESS OFFICER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Pejabat Kesadaran Keamanan Siber (Cybersecurity Awareness Officer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Keamanan Informasi dan Siber (Information and Cyber Security) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Pejabat Kesadaran Keamanan Siber (Cybersecurity Awareness Officer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Pejabat Kesadaran Keamanan Siber (Cybersecurity Awareness Officer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Pejabat Kesadaran Keamanan Siber (Cybersecurity Awareness Officer)/Surat Tugas yang relevan dengan jabatan Pejabat Kesadaran Keamanan Siber (Cybersecurity Awareness Officer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Pejabat Kesadaran Keamanan Siber (Cybersecurity Awareness Officer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 54,
+      "slug": "penyelenggara-program-kesadaran-keamanan-informasi-information-security-awareness-program-officer",
+      "name": "PENYELENGGARA PROGRAM KESADARAN KEAMANAN INFORMASI (INFORMATION SECURITY AWARENESS PROGRAM OFFICER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Penyelenggara Program Kesadaran Keamanan Informasi (Information Security Awareness Program Officer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Keamanan Informasi dan Siber (Information and Cyber Security) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Penyelenggara Program Kesadaran Keamanan Informasi (Information Security Awareness Program Officer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Penyelenggara Program Kesadaran Keamanan Informasi (Information Security Awareness Program Officer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Penyelenggara Program Kesadaran Keamanan Informasi (Information Security Awareness Program Officer)/Surat Tugas yang relevan dengan jabatan Penyelenggara Program Kesadaran Keamanan Informasi (Information Security Awareness Program Officer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Penyelenggara Program Kesadaran Keamanan Informasi (Information Security Awareness Program Officer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 55,
+      "slug": "insinyur-jaringan-senior-senior-network-engineer",
+      "name": "INSINYUR JARINGAN SENIOR (SENIOR NETWORK ENGINEER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Insinyur Jaringan Senior (Senior Network Engineer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Teknologi dan Infrastruktur (Infrastructure and Technology) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Insinyur Jaringan Senior (Senior Network Engineer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Insinyur Jaringan Senior (Senior Network Engineer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Insinyur Jaringan Senior (Senior Network Engineer)/Surat Tugas yang relevan dengan jabatan Insinyur Jaringan Senior (Senior Network Engineer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Insinyur Jaringan Senior (Senior Network Engineer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 56,
+      "slug": "insinyur-sistem-system-engineer",
+      "name": "INSINYUR SISTEM (SYSTEM ENGINEER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada jabatan Insinyur Sistem (System Engineer) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Teknologi dan Infrastruktur (Infrastructure and Technology) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Insinyur Sistem (System Engineer) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Insinyur Sistem (System Engineer) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Insinyur Sistem (System Engineer)/Surat Tugas yang relevan dengan jabatan Insinyur Sistem (System Engineer); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Insinyur Sistem (System Engineer) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 57,
+      "slug": "manajer-pusat-data-data-center-manager",
+      "name": "MANAJER PUSAT DATA (DATA CENTER MANAGER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Manajer Pusat Data (Data Center Manager) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Teknologi dan Infrastruktur (Infrastructure and Technology) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Manajer Pusat Data (Data Center Manager) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Manajer Pusat Data (Data Center Manager) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Manajer Pusat Data (Data Center Manager)/Surat Tugas yang relevan dengan jabatan Manajer Pusat Data (Data Center Manager); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Manajer Pusat Data (Data Center Manager) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 58,
+      "slug": "administrator-jaringan-network-administrator",
+      "name": "ADMINISTRATOR JARINGAN (NETWORK ADMINISTRATOR)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Administrator Jaringan (Network Administrator) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Teknologi dan Infrastruktur (Infrastructure and Technology) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Administrator Jaringan (Network Administrator) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Administrator Jaringan (Network Administrator) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Administrator Jaringan (Network Administrator)/Surat Tugas yang relevan dengan jabatan Administrator Jaringan (Network Administrator); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Administrator Jaringan (Network Administrator) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 59,
+      "slug": "administrator-sistem-system-administrator",
+      "name": "ADMINISTRATOR SISTEM (SYSTEM ADMINISTRATOR)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Administrator Sistem (System Administrator) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Teknologi dan Infrastruktur (Infrastructure and Technology) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Administrator Sistem (System Administrator) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Administrator Sistem (System Administrator) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Administrator Sistem (System Administrator)/Surat Tugas yang relevan dengan jabatan Administrator Sistem (System Administrator); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Administrator Sistem (System Administrator) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 60,
+      "slug": "teknisi-pusat-data-muda-associate-data-center-technician",
+      "name": "TEKNISI PUSAT DATA MUDA (ASSOCIATE DATA CENTER TECHNICIAN)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Teknisi Pusat Data Muda (Associate Data Center Technician) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Teknologi dan Infrastruktur (Infrastructure and Technology) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Teknisi Pusat Data Muda (Associate Data Center Technician) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Teknisi Pusat Data Muda (Associate Data Center Technician) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Teknisi Pusat Data Muda (Associate Data Center Technician)/Surat Tugas yang relevan dengan jabatan Teknisi Pusat Data Muda (Associate Data Center Technician); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Teknisi Pusat Data Muda (Associate Data Center Technician) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 61,
+      "slug": "kepala-manajemen-layanan-ti-lead-it-services-management",
+      "name": "KEPALA MANAJEMEN LAYANAN TI (LEAD IT SERVICES MANAGEMENT)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Doktor/Doktor Terapan program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Kepala Manajemen Layanan TI (Lead IT Services Management) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Layanan Teknologi Informasi (Information Technology Services) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Kepala Manajemen Layanan TI (Lead IT Services Management) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Kepala Manajemen Layanan TI (Lead IT Services Management) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Kepala Manajemen Layanan TI (Lead IT Services Management)/Surat Tugas yang relevan dengan jabatan Kepala Manajemen Layanan TI (Lead IT Services Management); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Kepala Manajemen Layanan TI (Lead IT Services Management) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 62,
+      "slug": "manajer-layanan-ti-it-service-manager",
+      "name": "MANAJER LAYANAN TI (IT SERVICE MANAGER)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa program Magister/Magister Terapan program studi sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Manajer Layanan TI (IT Service Manager) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Layanan Teknologi Informasi (Information Technology Services) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Manajer Layanan TI (IT Service Manager) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Manajer Layanan TI (IT Service Manager) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Manajer Layanan TI (IT Service Manager)/Surat Tugas yang relevan dengan jabatan Manajer Layanan TI (IT Service Manager); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Manajer Layanan TI (IT Service Manager) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 63,
+      "slug": "analis-web-web-analyst",
+      "name": "ANALIS WEB (WEB ANALYST)",
+      "basic_requirements": [
+        "Fotokopi Kartu Hasil Studi/Transkrip Nilai mahasiswa Diploma/Strata 1 sesuai dengan bidang Teknologi Informasi dan Komunikasi, yang tercantum mata kuliah mencakup seluruh unit kompetensi pada okupasi Analis Web (Web Analyst) dan Fotokopi Surat Keterangan/Sertifikat praktik industri/magang pada Area Fungsi Layanan Teknologi Informasi (Information Technology Services) / minimal 2 (dua) rekaman hasil proyek sesuai dengan jabatan Analis Web (Web Analyst) yang telah mendapatkan validasi dari pihak ketiga relevan dan kredibel; atau",
+        "Fotokopi Sertifikat pelatihan berbasis kompetensi okupasi Analis Web (Web Analyst) yang diterbitkan oleh Lembaga Pelatihan Vokasi; atau",
+        "Fotokopi Surat Keterangan/SK pengangkatan/Kontrak kerja jabatan Analis Web (Web Analyst)/Surat Tugas yang relevan dengan jabatan Analis Web (Web Analyst); atau",
+        "Fotokopi Surat Keterangan pengalaman kerja pada jabatan Analis Web (Web Analyst) minimal 6 bulan dalam 2 tahun terakhir."
+      ],
+      "administrative_requirements": null,
+      "license_status": null
+    },
+    {
+      "id": 64,
+      "slug": "analisis-data-lanjutan-untuk-kebutuhan-bisnis-advanced-data-analysis-for-business-needs",
+      "name": "ANALISIS DATA LANJUTAN UNTUK KEBUTUHAN BISNIS (ADVANCED DATA ANALYSIS FOR BUSINESS NEEDS)",
+      "basic_requirements": [
+        "Salinan sertifikat lulus pelatihan berbasis kompetensi Analisis Data Lanjutan Untuk Kebutuhan Bisnis (Advanced Data Analysis For Business Needs) dari lembaga pelatihan kerja atau pelatihan vokasi; atau",
+        "Surat keterangan sedang menjabat sebagai Analisis Data Lanjutan Untuk Kebutuhan Bisnis (Advanced Data Analysis For Business Needs); atau",
+        "Surat keterangan pengalaman kerja sebagai Analisis Data Lanjutan Untuk Kebutuhan Bisnis (Advanced Data Analysis For Business Needs) minimal 7 (tujuh) tahun; atau",
+        "Salinan transkrip nilai mahasiswa magister semester 1 (satu) s.d. 2 (dua) program studi Statistika/Sains Data/Computer Science/Informatika/program studi serumpun atau salinan transkrip nilai mahasiswa magister semester 1 (satu) s.d. 2 (dua) yang membuktikan telah menempuh mata kuliah yang relevan dengan seluruh unit kompetensi pada jabatan Analisis Data Lanjutan Untuk Kebutuhan Bisnis (Advanced Data Analysis For Business Needs); atau",
+        "Salinan ijazah pendidikan tinggi program D4/S1 Statistika/Sains Data/Computer Science/Informatika/program studi serumpun atau salinan transkrip nilai dari pendidikan tinggi program D4/S1 yang membuktikan telah menempuh mata kuliah yang relevan dengan seluruh unit kompetensi pada jabatan Analisis Data Lanjutan Untuk Kebutuhan Bisnis (Advanced Data Analysis For Business Needs) disertai dengan surat keterangan kerja yang membuktikan pengalaman kerja minimal 2 (dua) tahun di bidang Data Analitik secara berkelanjutan."
+      ],
+      "administrative_requirements": null,
+      "license_status": "Verifikasi BNSP"
+    },
+    {
+      "id": 65,
+      "slug": "persiapan-data-dalam-analisis-data-data-preparation-in-data-analysis",
+      "name": "PERSIAPAN DATA DALAM ANALISIS DATA (DATA PREPARATION IN DATA ANALYSIS)",
+      "basic_requirements": [
+        "Salinan sertifikat lulus pelatihan berbasis kompetensi Persiapan Data Dalam Analisis Data (Data Preparation In Data Analysis) dari lembaga pelatihan kerja atau pelatihan vokasi; atau",
+        "Surat keterangan sedang menjabat sebagai Persiapan Data Dalam Analisis Data (Data Preparation In Data Analysis); atau",
+        "Surat keterangan pengalaman kerja sebagai Persiapan Data Dalam Analisis Data (Data Preparation In Data Analysis) minimal 5 (lima) tahun; atau",
+        "Salinan transkrip nilai mahasiswa semester 1 (satu) s.d. 5 (lima) D3 semua jurusan dan mempunyai pengalaman di bidang Data Management selama 1 (satu) tahun secara berkelanjutan; atau",
+        "Salinan ijazah SMK semua jurusan disertai dengan surat keterangan kerja yang membuktikan pengalaman kerja 3 (tiga) tahun di bidang Data Management."
+      ],
+      "administrative_requirements": null,
+      "license_status": "Verifikasi BNSP"
+    }
+  ]
+}
