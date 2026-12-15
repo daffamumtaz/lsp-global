@@ -19,14 +19,11 @@ use Filament\Forms\Components\Repeater;
 use Filament\Tables\Table;
 use Google\Client as GoogleClient;
 use Google\Service\Drive as GoogleDriveService;
-use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Filesystem\FilesystemAdapter;
 use Illuminate\Foundation\Events\DiagnosingHealth;
-use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Gate;
-use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Validation\Rules\Password;
@@ -46,7 +43,6 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         Password::defaults(fn (): Password => Password::min(12));
-        RateLimiter::for('public-content', fn (Request $request): Limit => Limit::perMinute(max(1, (int) config('security.public_content_requests_per_minute')))->by($request->ip()));
         foreach ([Tuk::class, Assessor::class, CertificationScheme::class, SchemeCategory::class, GalleryItem::class, Media::class, SitePage::class] as $model) {
             $model::observe(ContentDirectoryObserver::class);
         }

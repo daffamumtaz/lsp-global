@@ -25,24 +25,20 @@ class PublicContentProtectionTest extends TestCase
         RefreshDatabaseState::$migrated = false;
     }
 
-    public function test_public_content_shares_a_configurable_per_ip_limit(): void
+    public function test_removed_content_directory_api_returns_not_found(): void
     {
-        config(['security.public_content_requests_per_minute' => 2]);
-        $this->getJson('/api/content-directory')->assertOk();
-        $this->getJson('/api/content-directory')->assertOk();
-        $this->getJson('/api/content-directory')->assertTooManyRequests()->assertHeader('Retry-After');
-        $this->withServerVariables(['REMOTE_ADDR' => '198.51.100.7'])->getJson('/api/content-directory')->assertOk();
+        $this->getJson('/api/content-directory')->assertNotFound();
     }
 
     public function test_directory_reuses_queries_then_expires_after_thirty_seconds(): void
     {
         $this->freezeTime();
-        $this->getJson('/api/content-directory')->assertOk();
+        $this->directoryJson()->assertOk();
         DB::enableQueryLog();
-        $this->getJson('/api/content-directory')->assertOk();
+        $this->directoryJson()->assertOk();
         $this->assertSame([], DB::getQueryLog());
         $this->travel(31)->seconds();
-        $this->getJson('/api/content-directory')->assertOk();
+        $this->directoryJson()->assertOk();
         $this->assertNotEmpty(DB::getQueryLog());
         DB::disableQueryLog();
     }
@@ -56,8 +52,8 @@ class PublicContentProtectionTest extends TestCase
         $album = GalleryItem::factory()->create();
         $album->addMedia(UploadedFile::fake()->image('photo.jpg'))->toMediaCollection('gallery');
 
-        $original = $this->getJson('/api/content-directory')->assertOk()->json();
-        $this->getJson('/api/content-directory')->assertOk()->assertExactJson($original);
+        $original = $this->directoryJson()->assertOk()->json();
+        $this->directoryJson()->assertOk()->assertExactJson($original);
     }
 
     public static function directoryModels(): array
@@ -68,45 +64,45 @@ class PublicContentProtectionTest extends TestCase
     #[DataProvider('directoryModels')]
     public function test_committed_create_update_and_delete_are_immediately_public(string $model, string $field): void
     {
-        $this->getJson('/api/content-directory')->assertOk();
+        $this->directoryJson()->assertOk();
         $record = $model::factory()->create([$field => 'Initial directory record']);
-        $this->getJson('/api/content-directory')->assertJsonFragment([$field => 'Initial directory record']);
+        $this->directoryJson()->assertJsonFragment([$field => 'Initial directory record']);
         $record->update([$field => 'Updated directory record']);
-        $this->getJson('/api/content-directory')->assertJsonFragment([$field => 'Updated directory record'])->assertJsonMissing([$field => 'Initial directory record']);
+        $this->directoryJson()->assertJsonFragment([$field => 'Updated directory record'])->assertJsonMissing([$field => 'Initial directory record']);
         $record->delete();
-        $this->getJson('/api/content-directory')->assertJsonMissing([$field => 'Updated directory record']);
+        $this->directoryJson()->assertJsonMissing([$field => 'Updated directory record']);
     }
 
     public function test_category_changes_invalidate_cached_scheme_names_and_empty_categories(): void
     {
         CertificationScheme::factory()->create(['category' => 'Nama Awal']);
         $category = SchemeCategory::query()->where('name', 'Nama Awal')->firstOrFail();
-        $this->getJson('/api/content-directory')->assertJsonPath('data.schemes.0.category', 'Nama Awal');
+        $this->directoryJson()->assertJsonPath('data.schemes.0.category', 'Nama Awal');
 
         $category->update(['name' => 'Nama Baru']);
-        $this->getJson('/api/content-directory')->assertJsonPath('data.schemes.0.category', 'Nama Baru');
+        $this->directoryJson()->assertJsonPath('data.schemes.0.category', 'Nama Baru');
 
         $category->delete();
-        $this->getJson('/api/content-directory')->assertJsonPath('data.schemes.0.category', '');
+        $this->directoryJson()->assertJsonPath('data.schemes.0.category', '');
     }
 
     public function test_transactions_bypass_shared_cache_and_rollback_does_not_publish_dirty_data(): void
     {
         $record = Assessor::factory()->create(['name' => 'Committed name']);
-        $original = $this->getJson('/api/content-directory')->json();
+        $original = $this->directoryJson()->json();
         $version = Cache::get(ContentDirectoryObserver::CACHE_VERSION_KEY);
         DB::beginTransaction();
         try {
             $record->update(['name' => 'Uncommitted name']);
-            $this->getJson('/api/content-directory')->assertJsonFragment(['name' => 'Uncommitted name']);
+            $this->directoryJson()->assertJsonFragment(['name' => 'Uncommitted name']);
             $this->assertSame($version, Cache::get(ContentDirectoryObserver::CACHE_VERSION_KEY));
         } finally {
             DB::rollBack();
         }
         $this->assertSame($version, Cache::get(ContentDirectoryObserver::CACHE_VERSION_KEY));
-        $this->getJson('/api/content-directory')->assertExactJson($original);
+        $this->directoryJson()->assertExactJson($original);
         DB::transaction(fn () => $record->refresh()->update(['name' => 'New committed name']));
-        $this->getJson('/api/content-directory')->assertJsonFragment(['name' => 'New committed name']);
+        $this->directoryJson()->assertJsonFragment(['name' => 'New committed name']);
     }
 
     public function test_uncommitted_response_cannot_populate_an_empty_shared_cache(): void
@@ -115,25 +111,25 @@ class PublicContentProtectionTest extends TestCase
         DB::beginTransaction();
         try {
             Assessor::factory()->create(['name' => 'Rolled back assessor']);
-            $this->getJson('/api/content-directory')->assertJsonFragment(['name' => 'Rolled back assessor']);
+            $this->directoryJson()->assertJsonFragment(['name' => 'Rolled back assessor']);
             $this->assertNull(Cache::get(ContentDirectoryObserver::CACHE_VERSION_KEY));
         } finally {
             DB::rollBack();
         }
-        $this->getJson('/api/content-directory')->assertJsonMissing(['name' => 'Rolled back assessor']);
+        $this->directoryJson()->assertJsonMissing(['name' => 'Rolled back assessor']);
     }
 
     public function test_gallery_media_writes_invalidate_the_cached_public_media_list(): void
     {
         Storage::fake('public');
         $item = GalleryItem::factory()->create();
-        $this->getJson('/api/content-directory')->assertJsonCount(0, 'data.gallery.0.media');
+        $this->directoryJson()->assertJsonCount(0, 'data.gallery.0.media');
 
         $media = $item->addMedia(UploadedFile::fake()->image('gallery.jpg'))->toMediaCollection('gallery');
-        $this->getJson('/api/content-directory')->assertJsonPath('data.gallery.0.media.0.src', $media->getFullUrl());
+        $this->directoryJson()->assertJsonPath('data.gallery.0.media.0.src', $media->getFullUrl());
         $media->update(['file_name' => 'renamed.jpg']);
-        $this->getJson('/api/content-directory')->assertJsonPath('data.gallery.0.media.0.src', $media->getFullUrl());
+        $this->directoryJson()->assertJsonPath('data.gallery.0.media.0.src', $media->getFullUrl());
         $media->delete();
-        $this->getJson('/api/content-directory')->assertJsonCount(0, 'data.gallery.0.media');
+        $this->directoryJson()->assertJsonCount(0, 'data.gallery.0.media');
     }
 }

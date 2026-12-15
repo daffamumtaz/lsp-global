@@ -18,7 +18,7 @@
     $favicon = $identity['favicon_url'] ?? $identity['icon_url'] ?? asset('favicon.ico');
     $appleIcon = $identity['icon_url'] ?? null;
     $canonicalUrl = $canonical ?: url()->current();
-    $metaImage = $ogImage ?: ($identity['logo_url'] ?? $identity['icon_url'] ?? asset('figma/imgLogoLspTikGlobal22.png'));
+    $metaImage = $ogImage ?: ($identity['logo_url'] ?? $identity['icon_url'] ?? asset('images/og-default.png'));
     $organization = array_filter([
         '@id' => url('/').'#organization',
         '@type' => 'Organization',

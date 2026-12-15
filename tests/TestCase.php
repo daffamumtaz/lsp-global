@@ -2,6 +2,7 @@
 
 namespace Tests;
 
+use App\Services\ContentDirectoryService;
 use App\Services\ProcessQueryService;
 use App\Services\PublicSiteDataService;
 use Illuminate\Foundation\Testing\TestCase as BaseTestCase;
@@ -15,6 +16,11 @@ abstract class TestCase extends BaseTestCase
     protected function jsonData(array $payload): TestResponse
     {
         return TestResponse::fromBaseResponse(response()->json($payload));
+    }
+
+    protected function directoryJson(string $origin = 'http://localhost'): TestResponse
+    {
+        return $this->jsonData(app(ContentDirectoryService::class)->directory($origin));
     }
 
     protected function landingJson(): TestResponse

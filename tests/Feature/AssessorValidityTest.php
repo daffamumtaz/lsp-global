@@ -27,7 +27,7 @@ class AssessorValidityTest extends TestCase
             'name' => $assessor->name, 'is_active' => true, 'expires_on' => '2025-01-01',
         ])->assertHasNoActionErrors();
         $this->assertSame('Kedaluwarsa', $assessor->refresh()->expiryStatus());
-        $this->getJson('/api/content-directory')->assertJsonCount(1, 'data.assessors')
+        $this->directoryJson()->assertJsonCount(1, 'data.assessors')
             ->assertJsonMissingPath('data.assessors.0.expires_on')->assertJsonMissingPath('data.assessors.0.expiry_status');
         Livewire::test(ManageAssessors::class)->assertSee('Asesor kritis');
     }

@@ -55,7 +55,7 @@ class SchemeCategoriesTest extends TestCase
         $second = CertificationScheme::factory()->create(['category' => 'Software', 'is_active' => false]);
         $other = CertificationScheme::factory()->create(['category' => 'Data']);
         $category = SchemeCategory::query()->where('name', 'Software')->firstOrFail();
-        $this->getJson('/api/content-directory')->assertJsonPath('data.schemes.0.category', 'Software');
+        $this->directoryJson()->assertJsonPath('data.schemes.0.category', 'Software');
 
         Livewire::test(CategoryTable::class)->callAction(TestAction::make('edit')->table($category), ['name' => 'Rekayasa Perangkat Lunak'])
             ->assertHasNoActionErrors();
@@ -63,7 +63,7 @@ class SchemeCategoriesTest extends TestCase
         $this->assertSame('Rekayasa Perangkat Lunak', $first->refresh()->category);
         $this->assertSame('Rekayasa Perangkat Lunak', $second->refresh()->category);
         $this->assertSame('Data', $other->refresh()->category);
-        $this->getJson('/api/content-directory')->assertJsonPath('data.schemes.0.category', 'Rekayasa Perangkat Lunak');
+        $this->directoryJson()->assertJsonPath('data.schemes.0.category', 'Rekayasa Perangkat Lunak');
     }
 
     public function test_deleting_category_clears_schemes_without_deleting_them(): void
@@ -80,7 +80,7 @@ class SchemeCategoriesTest extends TestCase
         $this->assertNull($first->refresh()->category);
         $this->assertNull($second->refresh()->category);
         $this->assertSame('Data', $other->refresh()->category);
-        $this->getJson('/api/content-directory')->assertJsonPath('data.schemes.0.category', '');
+        $this->directoryJson()->assertJsonPath('data.schemes.0.category', '');
         Livewire::test(ManageCertificationSchemes::class)
             ->callAction(TestAction::make('edit')->table($first), ['name' => 'Skema tanpa kategori'])
             ->assertHasNoActionErrors();

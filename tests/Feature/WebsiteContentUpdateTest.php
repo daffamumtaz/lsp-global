@@ -92,7 +92,7 @@ class WebsiteContentUpdateTest extends TestCase
         Livewire::test(Profile::class)->set('profileData.description', '<p></p>')->call('saveProfile')->assertHasNoFormErrors();
         $this->profileJson()->assertJsonPath('data.profile.description', '');
         GalleryItem::factory()->create(['description' => null]);
-        $this->getJson('/api/content-directory')->assertJsonPath('data.gallery.0.description', '');
+        $this->directoryJson()->assertJsonPath('data.gallery.0.description', '');
     }
 
     public function test_gallery_selection_opens_the_selected_album_form(): void

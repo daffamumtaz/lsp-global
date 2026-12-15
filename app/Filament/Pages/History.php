@@ -20,6 +20,7 @@ use Illuminate\Contracts\View\View;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Gate;
 use Spatie\Activitylog\Models\Activity;
 
 class History extends Page implements HasTable
@@ -36,6 +37,11 @@ class History extends Page implements HasTable
 
     protected static ?int $navigationSort = 4;
 
+    public static function canAccess(): bool
+    {
+        return Gate::allows('manage-admin');
+    }
+
     private const array SUBJECT_LABELS = [
         'CertificationScheme' => 'Skema Sertifikasi',
         'SitePage' => 'Halaman Situs',
@@ -48,7 +54,6 @@ class History extends Page implements HasTable
         'ProcessStep' => 'Langkah Alur Asesmen',
         'ProcessActor' => 'Aktor Alur Asesmen',
         'ProcessConnection' => 'Koneksi Alur Asesmen',
-        'ContactMessage' => 'Pesan Masuk',
         'User' => 'Akun Admin',
         'SchemeCategory' => 'Kategori Skema',
         'Media' => 'Berkas Media',

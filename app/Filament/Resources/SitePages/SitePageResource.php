@@ -2,7 +2,6 @@
 
 namespace App\Filament\Resources\SitePages;
 
-use App\Filament\Resources\SitePages\Pages\ListSitePageActivities;
 use App\Filament\Resources\SitePages\Pages\ManageSitePages;
 use App\Models\SitePage;
 use BackedEnum;
@@ -48,7 +47,6 @@ class SitePageResource extends Resource
     {
         return [
             'index' => ManageSitePages::route('/'),
-            'activities' => ListSitePageActivities::route('/{record}/activities'),
         ];
     }
 }

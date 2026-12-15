@@ -65,10 +65,6 @@ class AdminDashboardTest extends TestCase
                 ->assertDontSee('Halaman dalam Pengembangan');
         }
 
-        $this->get("/admin/site-pages/{$page->getKey()}/activities")
-            ->assertOk()
-            ->assertSee('Riwayat Landing Page');
-
         $this->assertFalse(SitePageResource::canCreate());
         $this->assertTrue(SitePageResource::canEdit($page));
         $this->assertFalse(SitePageResource::canDelete($page));

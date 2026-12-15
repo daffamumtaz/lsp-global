@@ -59,11 +59,11 @@ class ContentDirectoryTest extends TestCase
         $page->callAction('create', ['name' => 'TUK Baru', 'kind' => 'Mandiri', 'website_url' => 'https://example.com', 'code' => 'TUK-001', 'city' => 'Surabaya', 'province' => 'Jawa Timur', 'address' => 'Jalan Uji', 'maps_url' => 'https://www.google.com/maps?q=Surabaya', 'is_active' => true])->assertHasNoActionErrors()->assertNotified('Mitra / TUK berhasil ditambahkan.');
         $tuk = Tuk::query()->where('name', 'TUK Baru')->firstOrFail();
         $this->assertSame('Mandiri', $tuk->kind);
-        $this->getJson('/api/content-directory')->assertJsonPath('data.tuks.1.code', 'TUK-001')->assertJsonPath('data.tuks.1.kind', 'Mandiri')->assertJsonPath('data.tuks.1.maps_url', 'https://www.google.com/maps?q=Surabaya');
+        $this->directoryJson()->assertJsonPath('data.tuks.1.code', 'TUK-001')->assertJsonPath('data.tuks.1.kind', 'Mandiri')->assertJsonPath('data.tuks.1.maps_url', 'https://www.google.com/maps?q=Surabaya');
         $this->landingJson()->assertJsonPath('data.partners.1.name', 'TUK Baru')->assertJsonPath('data.partners.0.logo_url', url('/storage/tuks/jobhun.png'));
         Livewire::test(ManageTuks::class)->mountAction(TestAction::make('edit')->table($tuk))->assertActionMounted(TestAction::make('edit')->table($tuk));
         Livewire::test(ManageTuks::class)->callAction(TestAction::make('edit')->table($tuk), ['name' => 'TUK Baru', 'kind' => 'Sewaktu', 'website_url' => 'https://example.com', 'is_active' => false])->assertHasNoActionErrors()->assertNotified('Mitra / TUK berhasil diperbarui.');
-        $this->getJson('/api/content-directory')->assertJsonCount(1, 'data.tuks');
+        $this->directoryJson()->assertJsonCount(1, 'data.tuks');
         $this->landingJson()->assertJsonCount(1, 'data.partners');
         Livewire::test(ManageTuks::class)->callAction(TestAction::make('delete')->table($tuk))->assertHasNoActionErrors()->assertNotified('Mitra / TUK berhasil dihapus.');
         $this->assertModelMissing($tuk);
@@ -80,15 +80,15 @@ class ContentDirectoryTest extends TestCase
         Livewire::test(ManageTuks::class)->callAction('create', ['name' => 'Peta Uji', 'latitude' => -7.2574719, 'longitude' => 112.7520883, 'is_active' => true])->assertHasNoActionErrors();
         $tuk = Tuk::query()->where('name', 'Peta Uji')->firstOrFail();
         $this->assertSame(-7.2574719, $tuk->latitude);
-        $this->getJson('/api/content-directory')->assertJsonPath('data.tuks.1.latitude', -7.2574719)->assertJsonPath('data.tuks.1.longitude', 112.7520883)->assertJsonPath('data.tuks.0.latitude', null);
+        $this->directoryJson()->assertJsonPath('data.tuks.1.latitude', -7.2574719)->assertJsonPath('data.tuks.1.longitude', 112.7520883)->assertJsonPath('data.tuks.0.latitude', null);
         if ($fixturePath = getenv('TUK_BROWSER_FIXTURE')) {
-            file_put_contents($fixturePath, $this->getJson('/api/content-directory')->getContent());
+            file_put_contents($fixturePath, $this->directoryJson()->getContent());
         }
         Livewire::test(ManageTuks::class)->callAction(TestAction::make('edit')->table($tuk), ['name' => 'Peta Uji', 'latitude' => null, 'longitude' => null, 'is_active' => true])->assertHasNoActionErrors();
         $this->assertNull($tuk->refresh()->latitude);
         $this->assertNull($tuk->longitude);
         $tuk->update(['is_active' => false]);
-        $this->getJson('/api/content-directory')->assertJsonCount(1, 'data.tuks');
+        $this->directoryJson()->assertJsonCount(1, 'data.tuks');
     }
 
     public function test_filament_rejects_incomplete_and_out_of_range_coordinates(): void
@@ -126,12 +126,12 @@ class ContentDirectoryTest extends TestCase
     {
         Livewire::test(ManageAssessors::class)->callAction('create', ['name' => 'Asesor Uji', 'certificate' => 'MET-001', 'field' => 'TIK', 'is_active' => true])->assertHasNoActionErrors()->assertNotified('Asesor berhasil ditambahkan.');
         $assessor = Assessor::query()->firstOrFail();
-        $this->getJson('/api/content-directory')->assertJsonPath('data.assessors.0.certificate', 'MET-001');
+        $this->directoryJson()->assertJsonPath('data.assessors.0.certificate', 'MET-001');
         Livewire::test(ManageAssessors::class)->callAction(TestAction::make('deactivate')->table($assessor))->assertHasNoActionErrors()->assertNotified('Asesor berhasil dinonaktifkan.');
         $this->assertFalse($assessor->refresh()->is_active);
         Livewire::test(ManageAssessors::class)->callAction(TestAction::make('edit')->table($assessor), ['name' => 'Asesor Edit', 'certificate' => 'MET-002', 'field' => 'TIK', 'is_active' => false])->assertHasNoActionErrors()->assertNotified('Data asesor berhasil diperbarui.');
         $this->assertSame('Asesor Edit', $assessor->refresh()->name);
-        $this->getJson('/api/content-directory')->assertJsonCount(0, 'data.assessors');
+        $this->directoryJson()->assertJsonCount(0, 'data.assessors');
         Livewire::test(ManageAssessors::class)->callAction(TestAction::make('delete')->table($assessor))->assertHasNoActionErrors()->assertNotified('Asesor berhasil dihapus.');
         $this->assertModelMissing($assessor);
     }
@@ -142,7 +142,7 @@ class ContentDirectoryTest extends TestCase
         $data = ['name' => 'Skema Uji', 'slug' => 'skema-uji', 'category' => 'TIK', 'type' => 'Okupasi', 'level' => 3, 'price' => null, 'methods' => ['luring', 'jarak-jauh'], 'units' => [['code' => 'U.001', 'title' => 'Unit Uji']], 'basic_requirements' => [['requirement' => 'Pendidikan TIK']], 'administrative_requirements' => [['requirement' => 'KTP']], 'is_active' => true];
         Livewire::test(ManageCertificationSchemes::class)->callAction('create', $data)->assertHasNoActionErrors()->assertNotified('Skema sertifikasi berhasil ditambahkan.');
         $scheme = CertificationScheme::query()->firstOrFail();
-        $this->getJson('/api/content-directory')->assertJsonPath('data.schemes.0.units.0.code', 'U.001')->assertJsonPath('data.schemes.0.price', null);
+        $this->directoryJson()->assertJsonPath('data.schemes.0.units.0.code', 'U.001')->assertJsonPath('data.schemes.0.price', null);
         Livewire::test(ManageCertificationSchemes::class)->mountAction(TestAction::make('edit')->table($scheme))->assertActionMounted(TestAction::make('edit')->table($scheme));
         Livewire::test(ManageCertificationSchemes::class)->callAction(TestAction::make('deactivate')->table($scheme))->assertHasNoActionErrors()->assertNotified('Skema sertifikasi berhasil dinonaktifkan.');
         $this->assertFalse($scheme->refresh()->is_active);
@@ -151,7 +151,7 @@ class ContentDirectoryTest extends TestCase
         CertificationScheme::query()->where('slug', 'skema-uji-2')->firstOrFail()->update(['is_active' => false]);
         Livewire::test(ManageCertificationSchemes::class)->callAction(TestAction::make('edit')->table($scheme), [...$data, 'name' => 'Skema Edit', 'is_active' => false])->assertHasNoActionErrors()->assertNotified('Skema sertifikasi berhasil diperbarui.');
         $this->assertSame('Skema Edit', $scheme->refresh()->name);
-        $this->getJson('/api/content-directory')->assertJsonCount(0, 'data.schemes');
+        $this->directoryJson()->assertJsonCount(0, 'data.schemes');
         Livewire::test(ManageCertificationSchemes::class)->callAction(TestAction::make('delete')->table($scheme))->assertHasNoActionErrors()->assertNotified('Skema sertifikasi berhasil dihapus.');
         $this->assertModelMissing($scheme);
     }
@@ -159,14 +159,14 @@ class ContentDirectoryTest extends TestCase
     public function test_scheme_document_url_is_editable_published_and_must_be_secure(): void
     {
         $scheme = CertificationScheme::factory()->create(['methods' => ['luring'], 'is_active' => true]);
-        $this->getJson('/api/content-directory')->assertJsonPath('data.schemes.0.documentUrl', null);
+        $this->directoryJson()->assertJsonPath('data.schemes.0.documentUrl', null);
         $editor = Livewire::test(ManageCertificationSchemes::class);
         $editor->mountAction(TestAction::make('edit')->table($scheme))
             ->assertFormFieldExists('document_url', fn ($field): bool => $field->getLabel() === 'Link Dokumen Skema');
         $editor->call('unmountAction');
         $editor->callAction(TestAction::make('edit')->table($scheme), ['document_url' => 'https://drive.google.com/file/d/dokumen/view'])
             ->assertHasNoActionErrors();
-        $this->getJson('/api/content-directory')->assertJsonPath('data.schemes.0.documentUrl', 'https://drive.google.com/file/d/dokumen/view');
+        $this->directoryJson()->assertJsonPath('data.schemes.0.documentUrl', 'https://drive.google.com/file/d/dokumen/view');
         $editor->callAction(TestAction::make('edit')->table($scheme), ['document_url' => null])->assertHasNoActionErrors();
         $this->assertNull($scheme->refresh()->document_url);
         foreach (['http://drive.google.com/file/view', 'javascript:alert(1)', 'https://user:secret@drive.google.com/file/view'] as $invalid) {
@@ -221,7 +221,7 @@ class ContentDirectoryTest extends TestCase
             ->assertHasNoActionErrors();
         $item = GalleryItem::query()->where('title', 'Album Unggahan')->firstOrFail();
         $this->assertCount(1, $item->getMedia('gallery'));
-        $this->getJson('/api/content-directory')->assertJsonPath('data.gallery.0.media.0.type', 'photo');
+        $this->directoryJson()->assertJsonPath('data.gallery.0.media.0.type', 'photo');
     }
 
     public function test_gallery_requires_media_and_publishes_uploaded_album(): void
@@ -229,7 +229,7 @@ class ContentDirectoryTest extends TestCase
         Livewire::test(ManageGalleryItems::class)->callAction('createAlbum', ['media_type' => 'photo', 'title' => 'Kegiatan', 'date' => '2026-08-12', 'location' => 'Jakarta'])->assertHasActionErrors(['image' => 'required']);
         $item = GalleryItem::factory()->create(['title' => 'Kegiatan', 'year' => '2026']);
         $item->addMedia(UploadedFile::fake()->image('kegiatan.jpg'))->toMediaCollection('gallery');
-        $this->getJson('/api/content-directory')->assertJsonPath('data.gallery.0.title', 'Kegiatan')->assertJsonPath('data.gallery.0.media.0.type', 'photo')->assertJsonCount(1, 'data.gallery.0.media');
+        $this->directoryJson()->assertJsonPath('data.gallery.0.title', 'Kegiatan')->assertJsonPath('data.gallery.0.media.0.type', 'photo')->assertJsonCount(1, 'data.gallery.0.media');
         Livewire::test(ManageGalleryItems::class)->callAction(TestAction::make('edit')->table($item), ['title' => 'Kegiatan Edit', 'date' => '2025-08-12', 'location' => 'Bandung', 'description' => 'Diperbarui'])->assertHasNoActionErrors();
         $this->assertSame('Kegiatan Edit', $item->refresh()->title);
         Livewire::test(ManageGalleryItems::class)->callAction(TestAction::make('delete')->table($item))->assertHasNoActionErrors();
@@ -247,7 +247,7 @@ class ContentDirectoryTest extends TestCase
             ->set('mountedActions.0.data.image', [UploadedFile::fake()->image('satu.jpg'), UploadedFile::fake()->image('dua.jpg')])
             ->callMountedAction()->assertHasNoActionErrors();
 
-        $this->getJson('/api/content-directory')->assertOk()
+        $this->directoryJson()->assertOk()
             ->assertJsonPath('data.gallery.0.title', 'Asesmen Jakarta')
             ->assertJsonPath('data.gallery.0.location', 'Jakarta')
             ->assertJsonPath('data.gallery.0.date', '2025-08-12')
@@ -261,7 +261,7 @@ class ContentDirectoryTest extends TestCase
         Storage::fake('public');
         $item = GalleryItem::factory()->create(['media_type' => 'video']);
         $media = $item->addMedia(UploadedFile::fake()->createWithContent('asesmen.webm', file_get_contents(base_path('tests/Fixtures/gallery-video.webm'))))->toMediaCollection('gallery');
-        $this->getJson('/api/content-directory')->assertOk()
+        $this->directoryJson()->assertOk()
             ->assertJsonPath('data.gallery.0.media.0.type', 'video')
             ->assertJsonPath('data.gallery.0.media.0.src', $media->getFullUrl())
             ->assertJsonPath('data.gallery.0.media.0.thumbnail', '');

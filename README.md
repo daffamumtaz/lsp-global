@@ -1,17 +1,45 @@
-# LSP TIK Global
+# Web Profil LSP TIK Global
 
-Website publik dan CMS untuk profil lembaga, skema sertifikasi, TUK, asesor, galeri, dan panduan alur asesmen.
+Aplikasi web profil publik dan Content Management System (CMS) admin untuk **LSP TIK Global** berbasis Laravel 13, Filament 5, Livewire 4, Tailwind CSS, dan MariaDB.
 
-| Aplikasi | Teknologi | Petunjuk |
-| --- | --- | --- |
-| `frontend/` | Next.js 16, React 19, TypeScript | [Menjalankan frontend](frontend/README.md) |
-| `backend/` | Laravel 13, Filament 5, MariaDB | [Menjalankan backend](backend/README.md) |
+## Prasyarat Lokal
 
-Untuk hosting cPanel, gunakan [panduan deployment](deploy/cpanel/DEPLOY.md) dan [audit kompatibilitas](deploy/cpanel/AUDIT.md).
+- PHP 8.5 dengan ekstensi `ctype`, `curl`, `dom`, `exif`, `fileinfo`, `filter`, `gd`, `intl`, `mbstring`, `pdo_mysql`, `pdo_sqlite`, `xml`, `zip`
+- Composer 2.x
+- MariaDB 10.6+ / MySQL 8+ (pengujian PHPUnit default menggunakan SQLite)
 
-Frontend mengambil konten dari API backend. Admin mengelola konten melalui panel Filament. Pendaftaran dan komunikasi diteruskan ke kanal eksternal; website belum menyimpan transaksi sertifikasi peserta.
+## Setup & Pengembangan Lokal
 
-- [Guidebook codebase untuk pemula](frontend/docs/guidebook-codebase.md): setup, istilah, peta folder, alur data, contoh perubahan, dan pengujian.
-- [Audit gap sistem dan UX](frontend/docs/audit-sistem-ux.md): kondisi saat ini, bukti temuan, prioritas, dan kriteria perbaikan.
+1. Salin konfigurasi contoh dan pasang dependensi PHP:
 
-Jalankan perintah aplikasi dari folder masing-masing. Detail refaktor dan cleanup tercatat dalam guidebook.
+```bash
+cp .env.example .env
+composer install
+php artisan key:generate
+```
+
+2. Sesuaikan koneksi database di `.env`, lalu jalankan migrasi:
+
+```bash
+php artisan migrate
+```
+
+3. CSS publik dan Filament dikompilasi tanpa Node.js menggunakan binary Tailwind CSS standalone:
+
+```bash
+./bin/build-css.sh
+```
+
+4. Jalankan server pengembangan lokal:
+
+```bash
+php artisan serve
+```
+
+## Verifikasi
+
+```bash
+./vendor/bin/pint --test
+composer validate --strict
+php artisan test
+```

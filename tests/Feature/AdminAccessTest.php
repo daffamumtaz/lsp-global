@@ -2,6 +2,8 @@
 
 namespace Tests\Feature;
 
+use App\Filament\Pages\History;
+use App\Filament\Pages\Identity;
 use App\Filament\Resources\Tuks\Pages\ManageTuks;
 use App\Filament\Resources\Users\Pages\ManageUsers;
 use App\Models\User;
@@ -22,6 +24,10 @@ class AdminAccessTest extends TestCase
         $this->actingAs(User::factory()->create());
         $this->get('/admin')->assertForbidden();
         $this->get('/admin/users')->assertForbidden();
+        $this->get('/admin/history')->assertForbidden();
+        $this->get('/admin/identity')->assertForbidden();
+        $this->assertFalse(History::canAccess());
+        $this->assertFalse(Identity::canAccess());
         Filament::setCurrentPanel(Filament::getPanel('admin'));
         Livewire::test(ManageTuks::class)->assertForbidden();
     }
@@ -34,6 +40,10 @@ class AdminAccessTest extends TestCase
         $this->assertTrue($admin->refresh()->is_admin);
         $this->assertFalse($other->refresh()->is_admin);
         $this->actingAs($admin)->get('/admin')->assertOk();
+        $this->assertTrue(History::canAccess());
+        $this->assertTrue(Identity::canAccess());
+        $this->get('/admin/history')->assertOk();
+        $this->get('/admin/identity')->assertOk();
         $this->artisan('admin:grant', ['email' => 'missing@example.com'])->assertFailed();
     }
 

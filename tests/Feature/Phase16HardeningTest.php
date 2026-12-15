@@ -4,11 +4,13 @@ namespace Tests\Feature;
 
 use App\Jobs\RunBackup;
 use App\Models\CertificationScheme;
+use App\Models\SitePage;
 use App\Services\TurnstileVerifier;
 use App\Support\BackupStorage;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Artisan;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Route;
 use Tests\TestCase;
@@ -137,5 +139,30 @@ class Phase16HardeningTest extends TestCase
 
         $this->assertSame(['Organization', 'WebSite', 'Service', 'BreadcrumbList'], array_column($graph, '@type'));
         $this->assertSame('Skema Pengujian', $graph[2]['name']);
+    }
+
+    public function test_static_sitemap_urls_publish_lastmod_and_og_default_asset_exists(): void
+    {
+        SitePage::query()->updateOrCreate(
+            ['kind' => 'identity'],
+            ['title' => 'Identitas', 'content' => ['brand_name' => 'LSP TIK Global']],
+        );
+        DB::table('site_pages')
+            ->whereIn('kind', ['identity', 'sections'])
+            ->update(['updated_at' => '2025-07-15 12:00:00']);
+
+        $xml = $this->get('/sitemap.xml')->assertOk()->getContent();
+        $urlset = simplexml_load_string($xml);
+        $this->assertNotFalse($urlset);
+        $entries = [];
+        foreach ($urlset->url as $entry) {
+            $entries[(string) $entry->loc] = isset($entry->lastmod) ? (string) $entry->lastmod : null;
+        }
+        $this->assertSame('2025-07-15', $entries[url('/kontak')] ?? null);
+
+        $this->assertFileExists(public_path('images/og-default.png'));
+        $this->get('/')
+            ->assertOk()
+            ->assertSee(asset('images/og-default.png'), false);
     }
 }

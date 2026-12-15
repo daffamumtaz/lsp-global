@@ -33,6 +33,11 @@ class Identity extends Page
 
     protected static ?int $navigationSort = 1;
 
+    public static function canAccess(): bool
+    {
+        return Gate::allows('manage-admin');
+    }
+
     public ?array $data = [];
 
     public function mount(): void

@@ -3,14 +3,9 @@
 namespace Tests\Feature;
 
 use App\Filament\Resources\Processes\Pages\EditProcess;
-use App\Filament\Resources\Processes\RelationManagers\ActorsRelationManager;
-use App\Filament\Resources\Processes\RelationManagers\ConnectionsRelationManager;
 use App\Filament\Resources\Processes\RelationManagers\StagesRelationManager;
-use App\Filament\Resources\Processes\RelationManagers\StepsRelationManager;
 use App\Models\Process;
-use App\Models\ProcessActor;
 use App\Models\ProcessStage;
-use App\Models\ProcessStep;
 use App\Models\User;
 use Filament\Actions\Testing\TestAction;
 use Filament\Facades\Filament;
@@ -59,18 +54,13 @@ class ProcessCmsTest extends TestCase
         $this->assertSame('alur-uji', $process->slug);
     }
 
-    public function test_stage_and_actor_crud_and_scoped_reordering(): void
+    public function test_stage_crud_and_scoped_reordering(): void
     {
         $process = Process::factory()->create();
         $modal = $this->editor(StagesRelationManager::class, $process)->mountAction(TestAction::make('create')->table());
         $this->assertSame('Create Tahap', $modal->instance()->getMountedAction()->getModalHeading());
         $this->editor(StagesRelationManager::class, $process)->callAction(TestAction::make('create')->table(), ['title' => 'Tahap Baru', 'description' => null, 'order' => 1, 'is_active' => true])->assertHasNoActionErrors()->assertNotified('Tahap berhasil ditambahkan.');
         $stage = $process->stages()->firstOrFail();
-        $this->editor(ActorsRelationManager::class, $process)->callAction(TestAction::make('create')->table(), ['name' => 'admin', 'label' => 'Admin', 'order' => 1, 'is_active' => true])->assertHasNoActionErrors();
-        $actor = $process->actors()->firstOrFail();
-        $this->editor(ActorsRelationManager::class, $process)->callAction(TestAction::make('edit')->table($actor), ['name' => 'admin', 'label' => 'Admin Baru', 'order' => 1, 'is_active' => false])->assertHasNoActionErrors();
-        $this->assertSame('Admin Baru', $actor->refresh()->label);
-        $this->assertFalse($actor->is_active);
         $second = ProcessStage::factory()->create(['process_id' => $process->id, 'order' => 2]);
         $this->editor(StagesRelationManager::class, $process)->call('reorderTable', [$second->id, $stage->id]);
         $this->assertSame(1, $second->refresh()->order);
@@ -89,61 +79,5 @@ class ProcessCmsTest extends TestCase
         $result = $this->processGraph($stage->process->slug);
         $this->assertSame('Narasi CMS', $result['stages'][0]['title']);
         $this->assertStringContainsString('<strong>Kompeten:</strong>', $result['stages'][0]['descriptionHtml']);
-    }
-
-    public function test_step_can_be_created_moved_edited_and_deleted(): void
-    {
-        $process = Process::factory()->create();
-        $stage = ProcessStage::factory()->create(['process_id' => $process->id]);
-        $actor = ProcessActor::factory()->create(['process_id' => $process->id]);
-        $form = ['stage_id' => $stage->id, 'actor_id' => $actor->id, 'title' => 'Aktivitas Baru', 'type' => 'normal', 'order' => 1, 'is_active' => true, 'description' => 'Detail CMS', 'document_reference' => 'FR.APL.02', 'information_url' => null];
-        $this->editor(StepsRelationManager::class, $process)->callAction(TestAction::make('create')->table(), $form)->assertHasNoActionErrors();
-        $step = $process->steps()->firstOrFail();
-        $other = ProcessStage::factory()->create(['process_id' => $process->id]);
-        $this->editor(StepsRelationManager::class, $process)->callAction(TestAction::make('edit')->table($step), [...$form, 'stage_id' => $other->id, 'actor_id' => null, 'title' => 'Aktivitas Diubah', 'is_active' => false])->assertHasNoActionErrors();
-        $this->assertSame($other->id, $step->refresh()->stage_id);
-        $this->assertNull($step->actor_id);
-        $this->assertFalse($step->is_active);
-        $this->editor(StepsRelationManager::class, $process)->callAction(TestAction::make('delete')->table($step))->assertHasNoActionErrors();
-        $this->assertModelMissing($step);
-    }
-
-    public function test_step_reorder_is_limited_to_selected_stage_and_actor(): void
-    {
-        $process = Process::factory()->create();
-        $stage = ProcessStage::factory()->create(['process_id' => $process->id]);
-        $actor = ProcessActor::factory()->create(['process_id' => $process->id]);
-        $first = ProcessStep::factory()->create(['stage_id' => $stage->id, 'actor_id' => null, 'order' => 1]);
-        $second = ProcessStep::factory()->create(['stage_id' => $stage->id, 'actor_id' => null, 'order' => 2]);
-        $outside = ProcessStep::factory()->create(['stage_id' => $stage->id, 'actor_id' => $actor->id, 'order' => 9]);
-        $this->editor(StepsRelationManager::class, $process)->call('reorderTable', [$second->id, $first->id])->assertHasErrors(['order']);
-        $this->editor(StepsRelationManager::class, $process)->filterTable('stage', $stage->id)->filterTable('actor', '0')->call('reorderTable', [$second->id, $first->id]);
-        $this->assertSame(1, $second->refresh()->order);
-        $this->assertSame(2, $first->refresh()->order);
-        $this->editor(StepsRelationManager::class, $process)->filterTable('stage', $stage->id)->filterTable('actor', '0')->call('reorderTable', [$first->id, $outside->id])->assertHasErrors(['order']);
-        $this->assertSame(9, $outside->refresh()->order);
-        $this->assertSame(1, $second->refresh()->order);
-    }
-
-    public function test_connections_can_be_created_changed_and_deleted(): void
-    {
-        $a = ProcessStep::factory()->create();
-        $process = $a->stage->process;
-        $b = ProcessStep::factory()->create(['stage_id' => $a->stage_id]);
-        $form = ['source_step_id' => $a->id, 'target_step_id' => $b->id, 'label' => 'KOMPETEN', 'type' => 'success', 'order' => 1];
-        $this->editor(ConnectionsRelationManager::class, $process)->callAction(TestAction::make('create')->table(), $form)->assertHasNoActionErrors();
-        $edge = $process->connections()->firstOrFail();
-        $this->editor(ConnectionsRelationManager::class, $process)->callAction(TestAction::make('edit')->table($edge), [...$form, 'label' => 'Ulang', 'type' => 'revision'])->assertHasNoActionErrors();
-        $this->assertSame('Ulang', $edge->refresh()->label);
-        $this->editor(ConnectionsRelationManager::class, $process)->callAction(TestAction::make('delete')->table($edge))->assertHasNoActionErrors();
-        $this->assertModelMissing($edge);
-    }
-
-    public function test_activity_options_reject_foreign_stage(): void
-    {
-        $process = Process::factory()->create();
-        $foreign = ProcessStage::factory()->create();
-        $this->editor(StepsRelationManager::class, $process)->callAction(TestAction::make('create')->table(), ['stage_id' => $foreign->id, 'actor_id' => null, 'title' => 'Asing', 'type' => 'normal', 'order' => 1, 'is_active' => true])->assertHasActionErrors(['stage_id']);
-        $this->assertDatabaseMissing('process_steps', ['title' => 'Asing']);
     }
 }

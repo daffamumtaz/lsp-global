@@ -96,7 +96,7 @@ class LspGlobalImportTest extends TestCase
         $this->assertDatabaseCount('tuks', 45);
         $this->assertDatabaseCount('certification_schemes', 39);
         $this->assertDatabaseCount('assessors', 82);
-        $this->getJson('/api/content-directory')->assertOk()->assertJsonCount(44, 'data.tuks')->assertJsonCount(39, 'data.schemes')->assertJsonCount(82, 'data.assessors');
+        $this->directoryJson()->assertOk()->assertJsonCount(44, 'data.tuks')->assertJsonCount(39, 'data.schemes')->assertJsonCount(82, 'data.assessors');
     }
 
     public function test_verified_met_correction_resolves_the_source_conflict_and_unknown_expiry_remains_editable(): void
