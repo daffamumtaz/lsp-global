@@ -47,6 +47,7 @@ class AdminPanelProvider extends PanelProvider
             ->databaseTransactions()
             ->brandName(fn (): string => SitePage::identityContent()['brand_name'])
             ->brandLogo(fn (): string => filled($path = SitePage::identityContent()['logo_path']) ? Storage::disk('public')->url($path) : asset('admin-logo.png'))
+            ->darkModeBrandLogo(fn (): string => asset('admin-logo-dark.png'))
             ->favicon(fn (): string => filled($path = SitePage::identityContent()['admin_favicon_path']) ? Storage::disk('public')->url($path) : asset('admin-favicon.png'))
             ->brandLogoHeight('44px')
             ->sidebarWidth('272px')
