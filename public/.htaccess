@@ -5,6 +5,9 @@
 
     RewriteEngine On
 
+    # Allow cPanel, WHM, Webmail, and server CGI endpoints to bypass Laravel
+    RewriteRule ^(cpanel|whm|webmail|cgi-bin)(/|$) - [L,NC]
+
     # Block direct access to dotfiles (.env, .git, .htaccess, etc.) except .well-known
     RewriteRule (^|/)\.(?!well-known/) - [F,L]
 

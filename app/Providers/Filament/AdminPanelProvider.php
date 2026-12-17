@@ -48,7 +48,19 @@ class AdminPanelProvider extends PanelProvider
             ->brandName(fn (): string => SitePage::identityContent()['brand_name'])
             ->brandLogo(fn (): string => filled($path = SitePage::identityContent()['logo_path']) ? Storage::disk('public')->url($path) : asset('admin-logo.png'))
             ->darkModeBrandLogo(fn (): string => asset('admin-logo-dark.png'))
-            ->favicon(fn (): string => filled($path = SitePage::identityContent()['admin_favicon_path']) ? Storage::disk('public')->url($path) : asset('admin-favicon.png'))
+            ->favicon(static function (): string {
+                $path = SitePage::identityContent()['admin_favicon_path'];
+                if (filled($path)) {
+                    $url = Storage::disk('public')->url($path);
+                    $version = Storage::disk('public')->exists($path) ? Storage::disk('public')->lastModified($path) : null;
+
+                    return $version ? "{$url}?v={$version}" : $url;
+                }
+
+                $local = public_path('admin-favicon.png');
+
+                return asset('admin-favicon.png').(is_file($local) ? '?v='.filemtime($local) : '');
+            })
             ->brandLogoHeight('44px')
             ->sidebarWidth('272px')
             ->sidebarFullyCollapsibleOnDesktop()
