@@ -9,8 +9,10 @@ use App\Models\CertificationScheme;
 use App\Models\SitePage;
 use App\Models\Tuk;
 use App\Models\User;
+use App\Services\PublicSiteDataService;
 use Filament\Facades\Filament;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Cache;
 use Livewire\Livewire;
 use Spatie\Activitylog\Models\Activity;
 use Tests\TestCase;
@@ -352,5 +354,20 @@ class LandingPageTest extends TestCase
         $this->landingJson()->assertJsonPath('data.social_links.0.url', 'https://www.instagram.com/lspglobal/');
         $editor->set("data.social_links.{$key}.url", 'javascript:alert(1)')->call('save')->assertHasErrors(["data.social_links.{$key}.url"]);
         $this->landingJson()->assertJsonPath('data.social_links.0.url', 'https://www.instagram.com/lspglobal/');
+    }
+
+    public function test_public_site_data_service_survives_serialized_cache_without_allowed_classes(): void
+    {
+        config()->set('cache.default', 'database');
+        config()->set('cache.serializable_classes', false);
+        Cache::setDefaultDriver('database');
+        Cache::flush();
+
+        $service = app(PublicSiteDataService::class);
+        $first = $service->landing();
+        $second = $service->landing();
+
+        $this->assertSame($first['identity']['brand_name'], $second['identity']['brand_name']);
+        $this->assertSame($service->profile()['updated_at'], $service->profile()['updated_at']);
     }
 }

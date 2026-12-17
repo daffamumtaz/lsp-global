@@ -122,7 +122,17 @@ class PublicSiteDataService
         }
 
         $version = Cache::get(ContentDirectoryObserver::CACHE_VERSION_KEY, 'initial');
+        // Cache plain attribute arrays rather than Eloquent models because serializable_classes is disabled.
+        $attributes = Cache::remember("site-page:v2:{$version}:{$kind}", 60, static function () use ($load): ?array {
+            $page = $load();
 
-        return Cache::remember("site-page:{$version}:{$kind}", 60, $load) ?? new SitePage(['kind' => $kind]);
+            return $page instanceof SitePage ? $page->getAttributes() : null;
+        });
+
+        if (is_array($attributes)) {
+            return (new SitePage)->newFromBuilder($attributes);
+        }
+
+        return new SitePage(['kind' => $kind]);
     }
 }
